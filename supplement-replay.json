@@ -1,0 +1,5284 @@
+{
+  "scope": "Separate local simulation of the six cells with exclusions. Excluded policies stay outside all official analyses.",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.15",
+  "packages": {
+    "gymnasium": "1.2.3",
+    "numpy": "2.5.5",
+    "mujoco": "3.3.7"
+  },
+  "protocol_sha256": "6d08e823e12f28897d574de9d6c91d95b2e8da279cf5e2753697b05096de9ea7",
+  "source_sha256": "aad83d0730229aeed85780df141114116394a22893212190f652e991a9e09914",
+  "seeds": [
+    862071,
+    862072,
+    862073,
+    862074,
+    862075,
+    862076,
+    862077,
+    862078,
+    862079,
+    862080,
+    862081,
+    862082,
+    862083,
+    862084,
+    862085,
+    862086,
+    862087,
+    862088,
+    862089,
+    862090,
+    862091,
+    862092,
+    862093,
+    862094,
+    862095,
+    862096,
+    862097,
+    862098,
+    862099,
+    862100
+  ],
+  "policies": {
+    "teachers/Hopper": {
+      "status": "teacher",
+      "source_sha256": "091e1c431985361acd7411572f19d3b96ac5df15f38415c1973ac59d72bfa5af",
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 4153.756933392617,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 763,
+          "episode_return": 3261.0381390764815,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 4160.490303994152,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 4126.001118200367,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 921,
+          "episode_return": 4005.1096487048626,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 4056.5461018819374,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 4218.9266990574215,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 4136.084899528769,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 4132.840225137747,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 4186.190169751828,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 4149.215712257689,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 4172.908061446734,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 4254.9857546475505,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 713,
+          "episode_return": 3073.0091577854614,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 4141.039358586677,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 4103.924414609525,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 4134.274620484898,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 4229.613304213522,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 4179.875695935923,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 4152.532840228189,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 4139.814681789955,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 996,
+          "episode_return": 4339.885238948061,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 4157.720384966968,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 4165.014366071975,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 4166.52067670801,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 4144.842112450858,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 4220.109348830106,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 4155.686396942942,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 4203.101916623808,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 708,
+          "episode_return": 3029.2886239627655,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 4058.3448968739267,
+      "std": 319.2104715052888,
+      "minimum": 3029.2886239627655,
+      "maximum": 4339.885238948061,
+      "dt_s": 0.008,
+      "parameters": 69635,
+      "widths": [
+        11,
+        256,
+        256,
+        3
+      ],
+      "size_pct": 100.0,
+      "retention_pct": 100.0,
+      "actor_sha256": "091e1c431985361acd7411572f19d3b96ac5df15f38415c1973ac59d72bfa5af"
+    },
+    "teachers/Walker2d": {
+      "status": "teacher",
+      "source_sha256": "284ef515f42114bbd84a344b4b7c4d9f67ea46f372fa3bcb58d2dfc3c21a2a22",
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 6959.211988663088,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 1000,
+          "episode_return": 6946.593254525141,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 6981.853804811946,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 6948.031061064627,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 6954.696569481604,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 6954.601437413481,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 6956.078624516183,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 6962.405310426062,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 6955.127532997727,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 6957.357239188627,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 6912.593228935698,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 6911.548851572927,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 6973.756367389247,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 6939.335357494323,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 6966.767735881776,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 6923.544763228962,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 6967.145455328273,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 6925.1420680993115,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 6957.988600514178,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 6946.379733720555,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 6953.426119400202,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 6941.965685259582,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 6967.166514219927,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 6929.275728674993,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 6969.443746416622,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 6947.394742867424,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 6979.305834628775,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 6956.451228907242,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 6962.170035688602,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 6931.696145619868,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 6951.281825564567,
+      "std": 17.77153226017563,
+      "minimum": 6911.548851572927,
+      "maximum": 6981.853804811946,
+      "dt_s": 0.008,
+      "parameters": 71942,
+      "widths": [
+        17,
+        256,
+        256,
+        6
+      ],
+      "size_pct": 100.0,
+      "retention_pct": 99.99999999999999,
+      "actor_sha256": "284ef515f42114bbd84a344b4b7c4d9f67ea46f372fa3bcb58d2dfc3c21a2a22"
+    },
+    "Hopper-50-H1": {
+      "status": "valid",
+      "source_sha256": "057ce2fae0a9a7af6a118b4957557e3a89aee3d430a08ee754367e643c9cb798",
+      "commands": 35,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 277,
+          "episode_return": 1128.5430942527582,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 298,
+          "episode_return": 1236.30912020741,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 260,
+          "episode_return": 974.035588996811,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 252,
+          "episode_return": 954.5449664109645,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 252,
+          "episode_return": 953.7461453529032,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 265,
+          "episode_return": 1047.030658942556,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 287,
+          "episode_return": 1180.0882063954102,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 276,
+          "episode_return": 1121.765173023924,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 287,
+          "episode_return": 1179.218342337176,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 301,
+          "episode_return": 1247.5299516680868,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 287,
+          "episode_return": 1181.769596534935,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 282,
+          "episode_return": 1150.6169041865935,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 310,
+          "episode_return": 1293.6784241499684,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 297,
+          "episode_return": 1229.517491798502,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 312,
+          "episode_return": 1301.0311325517946,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 317,
+          "episode_return": 1302.8119604517026,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 316,
+          "episode_return": 1304.676289804675,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 262,
+          "episode_return": 1002.5777248686475,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 251,
+          "episode_return": 940.7640747266038,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 281,
+          "episode_return": 1149.0911093190564,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 303,
+          "episode_return": 1255.7438303646786,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 255,
+          "episode_return": 967.7260970981158,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 317,
+          "episode_return": 1305.9304046000912,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 313,
+          "episode_return": 1304.940528754837,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 256,
+          "episode_return": 966.6999376109426,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 253,
+          "episode_return": 958.8949434130027,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 326,
+          "episode_return": 1371.1734167468383,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 251,
+          "episode_return": 949.3391766515297,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 298,
+          "episode_return": 1235.1375817144299,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 276,
+          "episode_return": 1120.5071515674708,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 1143.8479674834139,
+      "std": 136.72975394476754,
+      "minimum": 940.7640747266038,
+      "maximum": 1371.1734167468383,
+      "dt_s": 0.008,
+      "parameters": 35315,
+      "widths": [
+        11,
+        256,
+        124,
+        3
+      ],
+      "size_pct": 50.71443957779852,
+      "retention_pct": 28.18508521452921,
+      "actor_sha256": "243bc6300caead31d88bf7388a68315701e934aab13b12a53a861a00c4979f04"
+    },
+    "Hopper-50-H2": {
+      "status": "quarantine",
+      "source_sha256": "25456f84564ae9d0a23f5cdf0f73eca83aaef839adecd7015a712de7ad6424e9",
+      "commands": 27,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 472,
+          "episode_return": 2008.317297552932,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 206,
+          "episode_return": 715.472976710417,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 454,
+          "episode_return": 1941.1620740997369,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 202,
+          "episode_return": 693.8274322400603,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 205,
+          "episode_return": 709.7183159559756,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 203,
+          "episode_return": 698.3090534503992,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 433,
+          "episode_return": 1846.6008419852847,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 206,
+          "episode_return": 716.3563303900642,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 469,
+          "episode_return": 1991.6728319855226,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 349,
+          "episode_return": 1375.428794262724,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 207,
+          "episode_return": 720.0957712185267,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 203,
+          "episode_return": 697.9697536582026,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 376,
+          "episode_return": 1601.4685224711739,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 202,
+          "episode_return": 695.7389790232214,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 403,
+          "episode_return": 1688.5342968382129,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 317,
+          "episode_return": 1317.2201878057722,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 324,
+          "episode_return": 1340.59078202037,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 422,
+          "episode_return": 1790.7979008399004,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 456,
+          "episode_return": 1951.410666163477,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 285,
+          "episode_return": 1069.3611275553312,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 202,
+          "episode_return": 697.0619621241568,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 210,
+          "episode_return": 732.2447233142877,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 405,
+          "episode_return": 1713.3248156439297,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 203,
+          "episode_return": 700.9990424405603,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 395,
+          "episode_return": 1666.1597652564085,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 284,
+          "episode_return": 1065.497910910868,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 325,
+          "episode_return": 1353.373129727212,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 284,
+          "episode_return": 1066.8282340510514,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 282,
+          "episode_return": 1058.8634019457143,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 205,
+          "episode_return": 710.0835584707231,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 1211.1496826704072,
+      "std": 486.93173412286507,
+      "minimum": 693.8274322400603,
+      "maximum": 2008.317297552932,
+      "dt_s": 0.008,
+      "parameters": 35438,
+      "widths": [
+        11,
+        255,
+        125,
+        3
+      ],
+      "size_pct": 50.89107489050047,
+      "retention_pct": 29.84343897442859,
+      "actor_sha256": "309d796ca7298983b7c13a75c8637c71aa177b6c5708f547953dd6dad08e1b02"
+    },
+    "Hopper-50-H3": {
+      "status": "quarantine",
+      "source_sha256": "9bbf09c21d75b668df75b9dd3feb1ff21cf56b5ed75ba2e80eb4b0e2e86cbc2b",
+      "commands": 32,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 128,
+          "episode_return": 381.5350787490421,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 127,
+          "episode_return": 379.3607365394764,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 128,
+          "episode_return": 381.4683462107387,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 128,
+          "episode_return": 382.6205724754978,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 128,
+          "episode_return": 381.75434277101635,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 128,
+          "episode_return": 380.6183055803137,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 128,
+          "episode_return": 381.3791987340546,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 127,
+          "episode_return": 379.6879718440949,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 128,
+          "episode_return": 382.95644439938326,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 128,
+          "episode_return": 382.18935997644417,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 127,
+          "episode_return": 380.53023790107625,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 128,
+          "episode_return": 381.5760837965735,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 126,
+          "episode_return": 378.5349340124439,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 127,
+          "episode_return": 379.57131162754524,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 126,
+          "episode_return": 378.45754128040994,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 126,
+          "episode_return": 379.2018838783835,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 126,
+          "episode_return": 379.72594926225,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 128,
+          "episode_return": 382.9617346194382,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 128,
+          "episode_return": 381.38305076369477,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 129,
+          "episode_return": 383.8051285813983,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 127,
+          "episode_return": 379.76711120432105,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 128,
+          "episode_return": 382.2341939692156,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 126,
+          "episode_return": 378.6661701885111,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 127,
+          "episode_return": 379.0526466231603,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 126,
+          "episode_return": 379.2325523474073,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 128,
+          "episode_return": 381.1413500674527,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 126,
+          "episode_return": 379.7026992261328,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 127,
+          "episode_return": 381.6656655189694,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 126,
+          "episode_return": 378.99559561449206,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 127,
+          "episode_return": 380.22566737067353,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 380.666728837787,
+      "std": 1.464390856574507,
+      "minimum": 378.45754128040994,
+      "maximum": 383.8051285813983,
+      "dt_s": 0.008,
+      "parameters": 35315,
+      "widths": [
+        11,
+        256,
+        124,
+        3
+      ],
+      "size_pct": 50.71443957779852,
+      "retention_pct": 9.379851602336904,
+      "actor_sha256": "4202c2d66a3cca57e02e1f81a7f00ce7b0d04142d453015f107c8a5a15a7c899"
+    },
+    "Hopper-max-E1": {
+      "status": "quarantine",
+      "source_sha256": "4bce18b58e2d339562b02def1124219b4d298feea7590ba377e2f183cfdcf6af",
+      "commands": 25,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 29,
+          "episode_return": 36.482018913157056,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 210,
+          "episode_return": 720.1270165005513,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 27,
+          "episode_return": 32.82438278267636,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 28,
+          "episode_return": 34.89910953919198,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 28,
+          "episode_return": 34.72139245175369,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 27,
+          "episode_return": 33.2535721748769,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 28,
+          "episode_return": 34.70696139494817,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 29,
+          "episode_return": 36.29611341923663,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 211,
+          "episode_return": 724.7218723448859,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 212,
+          "episode_return": 730.4985273023699,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 212,
+          "episode_return": 730.8678933034547,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 28,
+          "episode_return": 35.139747581407875,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 213,
+          "episode_return": 736.3434836122899,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 292,
+          "episode_return": 1080.8563706563575,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 210,
+          "episode_return": 719.6906556744851,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 211,
+          "episode_return": 728.156944103736,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 208,
+          "episode_return": 712.7896285841209,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 29,
+          "episode_return": 36.55170530959116,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 28,
+          "episode_return": 34.63783427877654,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 27,
+          "episode_return": 32.93662360225493,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 210,
+          "episode_return": 722.3199945823127,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 28,
+          "episode_return": 34.87877110046997,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 212,
+          "episode_return": 731.2659182769368,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 216,
+          "episode_return": 746.8113192681661,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 211,
+          "episode_return": 725.4063399611938,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 28,
+          "episode_return": 34.64271314731686,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 209,
+          "episode_return": 717.8813974083299,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 214,
+          "episode_return": 740.5362509623448,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 207,
+          "episode_return": 705.4004750867391,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 28,
+          "episode_return": 34.4836963428064,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 415.3376243222246,
+      "std": 361.5625694046901,
+      "minimum": 32.82438278267636,
+      "maximum": 1080.8563706563575,
+      "dt_s": 0.008,
+      "parameters": 44910,
+      "widths": [
+        11,
+        239,
+        173,
+        3
+      ],
+      "size_pct": 64.49343002800316,
+      "retention_pct": 10.23416281455408,
+      "actor_sha256": "20c5f401cc852dd58b83730633c2456a8f7e7d4f9568254727ad336f625520ea"
+    },
+    "Hopper-max-E2": {
+      "status": "valid",
+      "source_sha256": "5f40d69b8db020ad4a5283974ef714bfad31a0d0d87c1f2a97c8095251be6ec9",
+      "commands": 20,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 4148.16128754171,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 793,
+          "episode_return": 3393.484204232026,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 4157.384485641589,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 4141.448919085506,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 4177.455921004807,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 4049.1032022156814,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 4190.413349001358,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 4126.210842130789,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 4137.180319550978,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 4170.8436878280245,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 4144.312122898088,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 4159.841637201553,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 981,
+          "episode_return": 4233.200262936429,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 727,
+          "episode_return": 3133.566147646099,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 4133.574131020727,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 4059.524386995085,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 4126.294283404562,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 953,
+          "episode_return": 4149.1127096527525,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 4199.537303202195,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 938,
+          "episode_return": 4049.0983001469353,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 4181.820835578826,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 857,
+          "episode_return": 3731.329235081633,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 4143.552469493937,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 4236.856707900579,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 4169.128861652645,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 978,
+          "episode_return": 4230.025378305632,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 4208.142304404903,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 4149.686353301749,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 4227.861353694281,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 718,
+          "episode_return": 3079.550204141802,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 4047.9233735630964,
+      "std": 298.9644326860572,
+      "minimum": 3079.550204141802,
+      "maximum": 4236.856707900579,
+      "dt_s": 0.008,
+      "parameters": 55595,
+      "widths": [
+        11,
+        256,
+        202,
+        3
+      ],
+      "size_pct": 79.83772528182666,
+      "retention_pct": 99.74320754949,
+      "actor_sha256": "3dd8de2ed31e2d51035eb03bb36877d1bef002c89f7ba4107bf2eec3475617b7"
+    },
+    "Hopper-max-E3": {
+      "status": "quarantine",
+      "source_sha256": "1dfddf58ed437f092b02620126079f31677ec6695953c8a1f59df684abb2698f",
+      "commands": 25,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 4327.425253069726,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 1000,
+          "episode_return": 4158.258780614631,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 925,
+          "episode_return": 4061.9511281145096,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 4158.338033675668,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 4178.5686421581395,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 4148.629220220934,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 849,
+          "episode_return": 3705.612296006783,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 4163.351755698039,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 4193.296567827924,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 697,
+          "episode_return": 3056.6170818260034,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 4183.087645466659,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 4206.514277863723,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 500,
+          "episode_return": 2164.835782062837,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 4158.141643894626,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 4194.6093123871715,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 4073.8864940763324,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 4160.75872705763,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 4064.8687728617037,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 4184.067041086231,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 4162.002076356771,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 4178.313242146238,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 4200.057270970931,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 4165.684357847802,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 4111.915012706959,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 4149.759107414271,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 4075.1104721583956,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 4157.848256356327,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 4171.714730358842,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 4082.509250337071,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 4091.001070397802,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 4036.29111010069,
+      "std": 409.39713586208865,
+      "minimum": 2164.835782062837,
+      "maximum": 4327.425253069726,
+      "dt_s": 0.008,
+      "parameters": 54035,
+      "widths": [
+        11,
+        256,
+        196,
+        3
+      ],
+      "size_pct": 77.59747253536297,
+      "retention_pct": 99.45658175109206,
+      "actor_sha256": "11f1d95e2bf1d59e5da73672395f33c4e51054f038f47951091a1891d75d7471"
+    },
+    "Hopper-max-H1": {
+      "status": "quarantine",
+      "source_sha256": "83e964854f9c4e3dfce9fc8e05b3a6890b97589b31574443907da3884ca445e7",
+      "commands": 34,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 962,
+          "episode_return": 4166.793081260658,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 972,
+          "episode_return": 4195.385337066619,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 4040.240912137554,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 4150.684044123587,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 4212.370883873781,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 746,
+          "episode_return": 3226.40414362294,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 548,
+          "episode_return": 2234.3912304722903,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 4171.565871953053,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 4228.62224350472,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 4076.841435489462,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 932,
+          "episode_return": 4013.574027427128,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 913,
+          "episode_return": 3807.176977243903,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 4197.528314191845,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 4169.719792265711,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 672,
+          "episode_return": 2876.659633702635,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 4208.083377361422,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 4183.7814980240155,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 756,
+          "episode_return": 3150.619751435434,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 4159.0998701678745,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 4201.534696347621,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 787,
+          "episode_return": 3388.0401369678407,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 4176.531783292603,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 4143.666510664212,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 4218.982390904824,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 970,
+          "episode_return": 4258.163393012602,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 4149.645351930264,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 4204.010694162929,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 4151.390615039117,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 4203.870588859063,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 4162.479287758951,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 3957.595262475488,
+      "std": 476.5233919709706,
+      "minimum": 2234.3912304722903,
+      "maximum": 4258.163393012602,
+      "dt_s": 0.008,
+      "parameters": 50395,
+      "widths": [
+        11,
+        256,
+        182,
+        3
+      ],
+      "size_pct": 72.37021612694765,
+      "retention_pct": 97.51746988098414,
+      "actor_sha256": "c236bdd44e073189ef6c26699dd27a2efd1a1e9e844b476c2232b99b37573121"
+    },
+    "Hopper-max-H2": {
+      "status": "valid",
+      "source_sha256": "505cc8b07fd31d9cf839fc1196fd94dba10eef48afbba4fc57e039679fad5562",
+      "commands": 28,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 199,
+          "episode_return": 675.1842570812576,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 202,
+          "episode_return": 688.8859325530631,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 203,
+          "episode_return": 693.3448352606003,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 203,
+          "episode_return": 691.6423487416923,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 201,
+          "episode_return": 685.6185432409877,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 202,
+          "episode_return": 687.2378617954788,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 199,
+          "episode_return": 673.8538291812843,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 203,
+          "episode_return": 696.5477178745089,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 199,
+          "episode_return": 675.1675246335634,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 201,
+          "episode_return": 682.9848861669303,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 205,
+          "episode_return": 705.002856615624,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 201,
+          "episode_return": 682.1636825230557,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 199,
+          "episode_return": 677.7500953284869,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 201,
+          "episode_return": 686.4613130586429,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 198,
+          "episode_return": 670.9788361896706,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 198,
+          "episode_return": 675.7723012380947,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 197,
+          "episode_return": 668.9714524059391,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 201,
+          "episode_return": 684.6016767767265,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 198,
+          "episode_return": 670.889933724909,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 200,
+          "episode_return": 678.262582042184,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 201,
+          "episode_return": 684.0712473258852,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 198,
+          "episode_return": 670.7993074484743,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 198,
+          "episode_return": 672.7297395307309,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 203,
+          "episode_return": 694.815318103083,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 193,
+          "episode_return": 647.0044662221885,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 199,
+          "episode_return": 675.5639716569904,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 197,
+          "episode_return": 669.1405908390983,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 201,
+          "episode_return": 685.4145830329657,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 197,
+          "episode_return": 668.3086429877286,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 201,
+          "episode_return": 684.6521723299813,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 680.1274168636609,
+      "std": 11.008111029126992,
+      "minimum": 647.0044662221885,
+      "maximum": 705.002856615624,
+      "dt_s": 0.008,
+      "parameters": 48315,
+      "widths": [
+        11,
+        244,
+        183,
+        3
+      ],
+      "size_pct": 69.38321246499605,
+      "retention_pct": 16.758738701275767,
+      "actor_sha256": "766b5833d9cd6182470fde414524266596a10196fd57fbbef12c0dc96859d3b9"
+    },
+    "Hopper-max-H3": {
+      "status": "quarantine",
+      "source_sha256": "0dfcb9a181ef0038f2cdae8fe3f3d0a6664fdb358d8a6000d384747cf6213c48",
+      "commands": 32,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 28,
+          "episode_return": 34.5768768023589,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 28,
+          "episode_return": 34.533372163388854,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 28,
+          "episode_return": 34.063296261847384,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 28,
+          "episode_return": 34.6249483677231,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 28,
+          "episode_return": 34.41032484394141,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 28,
+          "episode_return": 34.4803708876479,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 28,
+          "episode_return": 34.449594189655,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 29,
+          "episode_return": 35.93069436574656,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 30,
+          "episode_return": 38.152192317133036,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 28,
+          "episode_return": 34.60957775508673,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 29,
+          "episode_return": 36.3672003814823,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 28,
+          "episode_return": 34.83698435287054,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 439,
+          "episode_return": 1851.5816700909222,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 29,
+          "episode_return": 36.55702744922649,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 291,
+          "episode_return": 1239.4814965795456,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 4220.86482433555,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 4223.865150019659,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 28,
+          "episode_return": 34.7221133118936,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 28,
+          "episode_return": 34.393496402065026,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 28,
+          "episode_return": 34.247773845831496,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 29,
+          "episode_return": 36.37861700973759,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 28,
+          "episode_return": 34.56612956944228,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 297,
+          "episode_return": 1268.7948262810191,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 29,
+          "episode_return": 36.21645758679649,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 128,
+          "episode_return": 389.2745889309558,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 28,
+          "episode_return": 34.39117210429604,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 4216.436317111459,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 225,
+          "episode_return": 880.952086234292,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 746,
+          "episode_return": 3220.9821797042646,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 28,
+          "episode_return": 34.30298650868935,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 741.6348115254842,
+      "std": 1352.0000957418608,
+      "minimum": 34.063296261847384,
+      "maximum": 4223.865150019659,
+      "dt_s": 0.008,
+      "parameters": 40023,
+      "widths": [
+        11,
+        248,
+        147,
+        3
+      ],
+      "size_pct": 57.47540748186975,
+      "retention_pct": 18.274317002893294,
+      "actor_sha256": "e37f372c69012ca0d575aaf3b727fd4237f44ab9258e02ea266245c15ed0a0dd"
+    },
+    "Walker2d-50-H1": {
+      "status": "valid",
+      "source_sha256": "024ad6e00bd7cdf43b35ad4978247050bbfc173d982a0f1cf239aa0060705418",
+      "commands": 30,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 16,
+          "episode_return": 2.6002320394140663,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 15,
+          "episode_return": 1.5787602071915767,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 16,
+          "episode_return": 2.15078491200938,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 15,
+          "episode_return": 1.541197097395739,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 15,
+          "episode_return": 1.4676519860582657,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 15,
+          "episode_return": 1.5105059324118588,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 16,
+          "episode_return": 2.3661098159997893,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 16,
+          "episode_return": 2.3333541729155893,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 15,
+          "episode_return": 1.6623530083514908,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 16,
+          "episode_return": 2.41106477177771,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 15,
+          "episode_return": 1.6574039890901409,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 15,
+          "episode_return": 1.5486983816356399,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 15,
+          "episode_return": 1.6040995514324636,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 15,
+          "episode_return": 1.5070940593530897,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 15,
+          "episode_return": 1.653971228959695,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 15,
+          "episode_return": 1.5327013183906528,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 16,
+          "episode_return": 2.6902625680597723,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 15,
+          "episode_return": 1.6862292154537197,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 16,
+          "episode_return": 2.412610273058474,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 16,
+          "episode_return": 2.409087516649047,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 15,
+          "episode_return": 1.560320675182434,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 15,
+          "episode_return": 1.6718873702092019,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 16,
+          "episode_return": 2.3994578448136616,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 15,
+          "episode_return": 1.4638406811380433,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 15,
+          "episode_return": 1.5403489093261253,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 16,
+          "episode_return": 2.5356776269545516,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 15,
+          "episode_return": 1.5982712582204555,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 15,
+          "episode_return": 1.6334575042348747,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 15,
+          "episode_return": 1.5641510464870616,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 16,
+          "episode_return": 2.3047021643339782,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 1.886542904216952,
+      "std": 0.4176148599496744,
+      "minimum": 1.4638406811380433,
+      "maximum": 2.6902625680597723,
+      "dt_s": 0.008,
+      "parameters": 36631,
+      "widths": [
+        17,
+        250,
+        125,
+        6
+      ],
+      "size_pct": 50.91740568791526,
+      "retention_pct": 0.02713949673682999,
+      "actor_sha256": "3240a65762ab738f53ed539099eee8ae5870f73610f769efd5ee356abd32d75c"
+    },
+    "Walker2d-50-H2": {
+      "status": "quarantine",
+      "source_sha256": "6c66a3350d5930fa3a0a95bd30dffd562ecab9aa11225916513afa311661d3b1",
+      "commands": 31,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 13,
+          "episode_return": 2.2634181252242795,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 13,
+          "episode_return": 2.2371704813412316,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 13,
+          "episode_return": 2.130443564972553,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 13,
+          "episode_return": 2.2164559502947223,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 13,
+          "episode_return": 2.113367427910391,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 13,
+          "episode_return": 2.081351059865397,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 13,
+          "episode_return": 2.226895619124148,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 13,
+          "episode_return": 2.1708300723388696,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 13,
+          "episode_return": 2.0941158856737245,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 14,
+          "episode_return": 1.9814065296185506,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 14,
+          "episode_return": 2.0291708201743184,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 13,
+          "episode_return": 2.1697413195178137,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 13,
+          "episode_return": 2.161677585708637,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 13,
+          "episode_return": 2.0197506215463106,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 13,
+          "episode_return": 1.972553388367224,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 13,
+          "episode_return": 2.058988180652555,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 14,
+          "episode_return": 2.3231825616607953,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 13,
+          "episode_return": 2.2458141299158108,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 13,
+          "episode_return": 2.258312485190107,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 13,
+          "episode_return": 2.272366125969796,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 13,
+          "episode_return": 2.1572482709975054,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 14,
+          "episode_return": 2.3176501973254595,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 13,
+          "episode_return": 1.9925700705359235,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 13,
+          "episode_return": 2.0907733215115227,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 14,
+          "episode_return": 2.4245152276089286,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 14,
+          "episode_return": 2.206758360335277,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 14,
+          "episode_return": 2.3365595835783743,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 13,
+          "episode_return": 1.9755819840054138,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 13,
+          "episode_return": 2.0910151857667008,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 14,
+          "episode_return": 2.1868599655164895,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 2.1602181367416273,
+      "std": 0.11674917576283934,
+      "minimum": 1.972553388367224,
+      "maximum": 2.4245152276089286,
+      "dt_s": 0.008,
+      "parameters": 36683,
+      "widths": [
+        17,
+        240,
+        131,
+        6
+      ],
+      "size_pct": 50.98968613605405,
+      "retention_pct": 0.031076543736106965,
+      "actor_sha256": "bd056cdab18541dd5447b0551c13ab1075ad15df14b0de5dd8eb098969474328"
+    },
+    "Walker2d-50-H3": {
+      "status": "valid",
+      "source_sha256": "5bfae50547fb06d6c7be165745e2c258cc5605cb6389789466271d676c5c4ab4",
+      "commands": 32,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 9,
+          "episode_return": -0.7554524860793903,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 10,
+          "episode_return": -0.1454726371835644,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 10,
+          "episode_return": -0.26301666843231775,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 10,
+          "episode_return": -0.2360985866145373,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 9,
+          "episode_return": -0.8892250347961228,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 9,
+          "episode_return": -1.0468271848738842,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 10,
+          "episode_return": -0.20271472251172096,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 10,
+          "episode_return": -0.3262765277506957,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 10,
+          "episode_return": -0.3015769412006114,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 9,
+          "episode_return": -1.294298795714162,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 9,
+          "episode_return": -1.206874924499179,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 10,
+          "episode_return": -0.3355654552873535,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 9,
+          "episode_return": -0.7353735490008071,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 10,
+          "episode_return": -0.40951355335230155,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 10,
+          "episode_return": -0.18176773326303852,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 10,
+          "episode_return": -0.2599785125164761,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 9,
+          "episode_return": -1.0616018328652854,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 10,
+          "episode_return": -0.13755650932380592,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 10,
+          "episode_return": -0.23063150650785713,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 10,
+          "episode_return": -0.2331530452539764,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 10,
+          "episode_return": -0.3542991494906482,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 9,
+          "episode_return": -0.9238838146229865,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 10,
+          "episode_return": -0.2794402148018117,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 10,
+          "episode_return": -0.38093931087438915,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 9,
+          "episode_return": -1.1466168083506678,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 9,
+          "episode_return": -1.1931102213192557,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 9,
+          "episode_return": -1.146797832235658,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 9,
+          "episode_return": -0.9937416888930847,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 10,
+          "episode_return": -0.296187160444088,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 9,
+          "episode_return": -1.1428615555117219,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": -0.6036951321190466,
+      "std": 0.4021782110434898,
+      "minimum": -1.294298795714162,
+      "maximum": -0.13755650932380592,
+      "dt_s": 0.008,
+      "parameters": 36664,
+      "widths": [
+        17,
+        235,
+        134,
+        6
+      ],
+      "size_pct": 50.96327597231103,
+      "retention_pct": -0.008684659135799258,
+      "actor_sha256": "7f5f7794d72a9488f07a275940fdb80e2f68a14799fbd423d68995a5d89d95c7"
+    },
+    "Walker2d-80-H1": {
+      "status": "valid",
+      "source_sha256": "28b1b5a8e3b7c11aef33948afdd1abebe983a82593196215680385d177f04029",
+      "commands": 21,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 6957.739377874212,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 1000,
+          "episode_return": 6959.32933571175,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 6979.22650160657,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 6954.234361986833,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 6972.500446322681,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 6948.822182476291,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 6947.111750238114,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 6965.449839505645,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 6964.180259816929,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 6959.934462033792,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 6908.231222182492,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 6904.721898021703,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 6981.268288316359,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 6954.157927391674,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 6970.476098257896,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 6922.375727396551,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 6973.230901865616,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 6932.0656960419965,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 6978.221453442691,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 6964.842706543912,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 6947.69755509949,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 6951.21635890101,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 6972.187414339495,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 6940.5558528381625,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 6971.355662568351,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 6942.663067791107,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 6979.84062586606,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 6966.375713650959,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 6971.144617094766,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 6937.924710571427,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 6955.969400525151,
+      "std": 19.75210278505699,
+      "minimum": 6904.721898021703,
+      "maximum": 6981.268288316359,
+      "dt_s": 0.008,
+      "parameters": 58266,
+      "widths": [
+        17,
+        256,
+        204,
+        6
+      ],
+      "size_pct": 80.99024213950126,
+      "retention_pct": 100.06743468439655,
+      "actor_sha256": "198d7c11bc3a3e67e58019c0d76517fb5576a495ddcb2c342d3a885d7e3deed4"
+    },
+    "Walker2d-80-H2": {
+      "status": "quarantine",
+      "source_sha256": "52de15ee36ac33e92a801c01618f01ed3c2a3a3d19ef9a0f34121deaf42fd25b",
+      "commands": 25,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 16,
+          "episode_return": 3.0586806377510873,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 16,
+          "episode_return": 3.138192295215324,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 17,
+          "episode_return": 4.128331999347603,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 15,
+          "episode_return": 1.7614654417831759,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 16,
+          "episode_return": 3.0060767152335672,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 16,
+          "episode_return": 2.9689220316613034,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 16,
+          "episode_return": 2.9077720953727764,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 16,
+          "episode_return": 2.8503320156645904,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 15,
+          "episode_return": 2.0086561750913434,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 15,
+          "episode_return": 1.4402197741632108,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 15,
+          "episode_return": 1.665884845562581,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 15,
+          "episode_return": 1.8787607561370294,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 6787.970217989829,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 15,
+          "episode_return": 1.8018861503695565,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 15,
+          "episode_return": 2.053010609824846,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 16,
+          "episode_return": 3.1128139776315655,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 16,
+          "episode_return": 3.115914191648639,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 15,
+          "episode_return": 1.9088546351807822,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 16,
+          "episode_return": 2.848709345786944,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 16,
+          "episode_return": 2.8421168637516443,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 16,
+          "episode_return": 2.978512835604458,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 16,
+          "episode_return": 3.076441093099003,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 16,
+          "episode_return": 2.9039893005655273,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 16,
+          "episode_return": 2.963560965094024,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 16,
+          "episode_return": 3.0998941329477576,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 15,
+          "episode_return": 1.6041186786565527,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 16,
+          "episode_return": 3.156357378004858,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 16,
+          "episode_return": 3.210069048726237,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 16,
+          "episode_return": 3.1776795823847683,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 16,
+          "episode_return": 2.797009988785848,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 228.84781505169585,
+      "std": 1217.9986154874096,
+      "minimum": 1.4402197741632108,
+      "maximum": 6787.970217989829,
+      "dt_s": 0.008,
+      "parameters": 58248,
+      "widths": [
+        17,
+        249,
+        210,
+        6
+      ],
+      "size_pct": 80.9652219843763,
+      "retention_pct": 3.292167125350429,
+      "actor_sha256": "7211954ef803b5c9506d17803a69c4e24dc31113947250b870227790ffe04282"
+    },
+    "Walker2d-80-H3": {
+      "status": "valid",
+      "source_sha256": "9d116ca3615db0aa7728738e8cf26471095c254ead81d47c34a1b31d8db0a789",
+      "commands": 18,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 6960.328446696975,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 1000,
+          "episode_return": 6966.8339567325775,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 6932.4600266374955,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 6897.0354921695825,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 6952.347908535712,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 6959.856853161234,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 6979.32529404232,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 6940.756510535078,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 1000,
+          "episode_return": 6928.397200712861,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 6943.491224586763,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 6930.598722087716,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 6929.4354022568305,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 6952.503424945882,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 6935.468667594836,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 6922.058564935828,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 6967.186027790438,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 6932.953529259078,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 6969.981827585889,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 6944.3686597127935,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 6941.565626002897,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 6940.784389243138,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 6951.510561874242,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 6942.164452213018,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 6960.249856433699,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 6939.255022477306,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 6929.816761508407,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 6949.842300521858,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 6942.479088699571,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 6932.403507746734,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 6955.892292614193,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 6944.378386643831,
+      "std": 16.50753202827601,
+      "minimum": 6897.0354921695825,
+      "maximum": 6979.32529404232,
+      "dt_s": 0.008,
+      "parameters": 58266,
+      "widths": [
+        17,
+        256,
+        204,
+        6
+      ],
+      "size_pct": 80.99024213950126,
+      "retention_pct": 99.90068826018033,
+      "actor_sha256": "4136dcd6801ec14804d25544e01e06ab647dfcbdb562404587720813e736013e"
+    },
+    "Walker2d-max-E1": {
+      "status": "valid",
+      "source_sha256": "6b21d332b1f113a2b58fdafcfc588d051aba5f02aae8c9582cb01d22ab6b817f",
+      "commands": 26,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 8,
+          "episode_return": -1.8758538401934588,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 9,
+          "episode_return": -1.3851782420979752,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 9,
+          "episode_return": -1.4892988351251735,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 9,
+          "episode_return": -1.7566388042143388,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 8,
+          "episode_return": -1.947250600041861,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 8,
+          "episode_return": -2.043467308544778,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 9,
+          "episode_return": -1.6263134065583218,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 9,
+          "episode_return": -1.7089418068869944,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 9,
+          "episode_return": -1.8494368033177038,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 8,
+          "episode_return": -2.1402433558446434,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 8,
+          "episode_return": -2.0690175718474206,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 8,
+          "episode_return": -1.903902101797759,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 9,
+          "episode_return": -1.552526785872853,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 9,
+          "episode_return": -1.9864326958998653,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 9,
+          "episode_return": -1.451271089792114,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 9,
+          "episode_return": -1.4861270298179412,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 9,
+          "episode_return": -1.784017770354982,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 9,
+          "episode_return": -1.6244740743289339,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 9,
+          "episode_return": -1.7449988537104542,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 9,
+          "episode_return": -1.7426441757666575,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 9,
+          "episode_return": -1.7978587800879566,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 8,
+          "episode_return": -1.960218826470066,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 9,
+          "episode_return": -1.730573198421432,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 9,
+          "episode_return": -1.8939999780377978,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 9,
+          "episode_return": -2.0374940561389803,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 8,
+          "episode_return": -2.030137187496934,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 8,
+          "episode_return": -1.9699062026040277,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 9,
+          "episode_return": -1.8194910198287837,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 9,
+          "episode_return": -1.78053695071501,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 8,
+          "episode_return": -1.9876862248530958,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": -1.8058645858889437,
+      "std": 0.19689810441396102,
+      "minimum": -2.1402433558446434,
+      "maximum": -1.3851782420979752,
+      "dt_s": 0.008,
+      "parameters": 52065,
+      "widths": [
+        17,
+        238,
+        195,
+        6
+      ],
+      "size_pct": 72.37079869895193,
+      "retention_pct": -0.025978871684464836,
+      "actor_sha256": "c8e2a1e4f08ed1e8868da4e2f6ceb09c1f8c040d2d3b0c24c7f74667a663197c"
+    },
+    "Walker2d-max-E2": {
+      "status": "valid",
+      "source_sha256": "d1eb5047f001f16cbb460c40d3422a9769d2fbb11e73d822326a800fca49364d",
+      "commands": 26,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 15,
+          "episode_return": 1.6128696146929564,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 13,
+          "episode_return": 0.5646156399209583,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 13,
+          "episode_return": 0.45896697533196185,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 14,
+          "episode_return": 1.0029365944566069,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 14,
+          "episode_return": 0.7892723657194461,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 14,
+          "episode_return": 0.9748537327148019,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 15,
+          "episode_return": 1.4268116576810677,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 15,
+          "episode_return": 1.3785804832212696,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 14,
+          "episode_return": 0.6500107218873994,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 15,
+          "episode_return": 1.4401962655803437,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 15,
+          "episode_return": 1.5925926839642508,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 14,
+          "episode_return": 0.8270393204198543,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 14,
+          "episode_return": 0.6900597588355724,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 14,
+          "episode_return": 0.7628173979237576,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 13,
+          "episode_return": 0.40325089520689894,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 13,
+          "episode_return": 0.4733109648077882,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 14,
+          "episode_return": 0.9221416333866589,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 15,
+          "episode_return": 1.6053984863536037,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 15,
+          "episode_return": 1.4600825765567187,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 15,
+          "episode_return": 1.445182969972225,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 15,
+          "episode_return": 1.4889771220134294,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 15,
+          "episode_return": 1.6104053473506152,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 15,
+          "episode_return": 1.3950618856134307,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 14,
+          "episode_return": 0.7766313978117075,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 15,
+          "episode_return": 1.2356472761901989,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 15,
+          "episode_return": 1.5775228065910052,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 15,
+          "episode_return": 1.4160291898949005,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 14,
+          "episode_return": 0.8296391062709925,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 14,
+          "episode_return": 0.7891668099881937,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 15,
+          "episode_return": 1.2732311755603605,
+          "terminated": true,
+          "truncated": false
+        }
+      ],
+      "mean": 1.095776761863966,
+      "std": 0.397775878170402,
+      "minimum": 0.40325089520689894,
+      "maximum": 1.6128696146929564,
+      "dt_s": 0.008,
+      "parameters": 48130,
+      "widths": [
+        17,
+        243,
+        175,
+        6
+      ],
+      "size_pct": 66.90111478691168,
+      "retention_pct": 0.01576366473639514,
+      "actor_sha256": "1df61f3e78b7eeec38b933cf701e9bb07a4935dfb9280573d47c54073c60073d"
+    },
+    "Walker2d-max-E3": {
+      "status": "quarantine",
+      "source_sha256": "f4b840ffa4d1c48a270bb0ce06c597b0d1c6966e7601290c402de906ad990ac9",
+      "commands": 29,
+      "episodes": [
+        {
+          "episode": 1,
+          "seed": 862071,
+          "steps": 1000,
+          "episode_return": 6879.334125482876,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 2,
+          "seed": 862072,
+          "steps": 1000,
+          "episode_return": 6841.434963339265,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 3,
+          "seed": 862073,
+          "steps": 1000,
+          "episode_return": 6815.159173831194,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 4,
+          "seed": 862074,
+          "steps": 1000,
+          "episode_return": 6876.229414249107,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 5,
+          "seed": 862075,
+          "steps": 1000,
+          "episode_return": 6840.414514650407,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 6,
+          "seed": 862076,
+          "steps": 1000,
+          "episode_return": 6844.20077127155,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 7,
+          "seed": 862077,
+          "steps": 1000,
+          "episode_return": 6827.95837186272,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 8,
+          "seed": 862078,
+          "steps": 1000,
+          "episode_return": 6849.180723378315,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 9,
+          "seed": 862079,
+          "steps": 15,
+          "episode_return": 2.1966997014101133,
+          "terminated": true,
+          "truncated": false
+        },
+        {
+          "episode": 10,
+          "seed": 862080,
+          "steps": 1000,
+          "episode_return": 6805.704712912576,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 11,
+          "seed": 862081,
+          "steps": 1000,
+          "episode_return": 6852.068361278303,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 12,
+          "seed": 862082,
+          "steps": 1000,
+          "episode_return": 6835.275482006143,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 13,
+          "seed": 862083,
+          "steps": 1000,
+          "episode_return": 6805.505115160706,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 14,
+          "seed": 862084,
+          "steps": 1000,
+          "episode_return": 6820.106770192654,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 15,
+          "seed": 862085,
+          "steps": 1000,
+          "episode_return": 6807.726497387779,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 16,
+          "seed": 862086,
+          "steps": 1000,
+          "episode_return": 6839.521386118613,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 17,
+          "seed": 862087,
+          "steps": 1000,
+          "episode_return": 6774.466219760233,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 18,
+          "seed": 862088,
+          "steps": 1000,
+          "episode_return": 6820.852348926665,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 19,
+          "seed": 862089,
+          "steps": 1000,
+          "episode_return": 6822.238262422179,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 20,
+          "seed": 862090,
+          "steps": 1000,
+          "episode_return": 6813.613676788861,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 21,
+          "seed": 862091,
+          "steps": 1000,
+          "episode_return": 6871.221361461263,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 22,
+          "seed": 862092,
+          "steps": 1000,
+          "episode_return": 6823.780553248887,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 23,
+          "seed": 862093,
+          "steps": 1000,
+          "episode_return": 6841.01727612702,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 24,
+          "seed": 862094,
+          "steps": 1000,
+          "episode_return": 6759.7212118030975,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 25,
+          "seed": 862095,
+          "steps": 1000,
+          "episode_return": 6821.56667406633,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 26,
+          "seed": 862096,
+          "steps": 1000,
+          "episode_return": 6811.724790601283,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 27,
+          "seed": 862097,
+          "steps": 1000,
+          "episode_return": 6832.6567477695,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 28,
+          "seed": 862098,
+          "steps": 1000,
+          "episode_return": 6850.645863412841,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 29,
+          "seed": 862099,
+          "steps": 1000,
+          "episode_return": 6813.269260183983,
+          "terminated": false,
+          "truncated": true
+        },
+        {
+          "episode": 30,
+          "seed": 862100,
+          "steps": 1000,
+          "episode_return": 6868.075188232972,
+          "terminated": false,
+          "truncated": true
+        }
+      ],
+      "mean": 6602.22888392096,
+      "std": 1225.8787907430824,
+      "minimum": 2.1966997014101133,
+      "maximum": 6879.334125482876,
+      "dt_s": 0.008,
+      "parameters": 55734,
+      "widths": [
+        17,
+        254,
+        196,
+        6
+      ],
+      "size_pct": 77.47074031858998,
+      "retention_pct": 94.9785816428863,
+      "actor_sha256": "a5862d734afcfc2bfec5821cf85cc57addce6d82da03ab2982f21b54d4d104e9"
+    }
+  }
+}

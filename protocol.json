@@ -1,0 +1,3645 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "memory": false,
+  "command_limit": 100,
+  "dispatch_seed": 270721331,
+  "order": [
+    "HalfCheetah-max-H3",
+    "Hopper-50-D3",
+    "Walker2d-80-C1",
+    "Hopper-max-G3",
+    "Walker2d-max-G1",
+    "Hopper-max-E2",
+    "Humanoid-80-C3",
+    "HalfCheetah-50-D3",
+    "Hardcore-80-E2",
+    "Hopper-max-F3",
+    "Hardcore-max-G2",
+    "HalfCheetah-50-H3",
+    "Walker2d-80-D1",
+    "Walker2d-max-H1",
+    "Walker2d-max-C3",
+    "Hopper-max-C1",
+    "Humanoid-max-F2",
+    "Hardcore-max-F3",
+    "HalfCheetah-80-F1",
+    "Humanoid-50-E1",
+    "Humanoid-max-H1",
+    "Walker2d-50-D3",
+    "Humanoid-max-F1",
+    "Walker2d-80-E3",
+    "Walker2d-80-C2",
+    "Hardcore-50-C3",
+    "Humanoid-max-E3",
+    "HalfCheetah-50-F3",
+    "Hopper-80-G1",
+    "Humanoid-50-F2",
+    "Hardcore-50-D3",
+    "Hardcore-80-D2",
+    "Hopper-50-E2",
+    "Walker2d-80-F1",
+    "Hopper-50-F2",
+    "HalfCheetah-50-E3",
+    "Hopper-80-F2",
+    "Walker2d-80-H1",
+    "Hardcore-50-F3",
+    "Hopper-50-C3",
+    "Walker2d-50-G1",
+    "Walker2d-50-F1",
+    "HalfCheetah-80-C2",
+    "Walker2d-80-H3",
+    "Hopper-80-H1",
+    "HalfCheetah-80-F2",
+    "Walker2d-max-E1",
+    "HalfCheetah-80-G2",
+    "Hopper-max-C3",
+    "Walker2d-80-E2",
+    "Hopper-80-E2",
+    "Hopper-80-D3",
+    "Hardcore-50-D2",
+    "Hardcore-50-F2",
+    "HalfCheetah-80-C3",
+    "Hopper-50-H2",
+    "HalfCheetah-50-E2",
+    "Humanoid-max-G3",
+    "Hardcore-max-C3",
+    "Humanoid-80-C1",
+    "Hardcore-80-E3",
+    "Humanoid-max-E2",
+    "Humanoid-80-E1",
+    "Humanoid-80-D3",
+    "HalfCheetah-80-D3",
+    "Humanoid-50-D2",
+    "HalfCheetah-max-F1",
+    "Walker2d-max-D3",
+    "Humanoid-50-C2",
+    "Walker2d-50-E1",
+    "Hardcore-50-E3",
+    "Hardcore-80-C3",
+    "Hopper-50-G1",
+    "Hardcore-80-D1",
+    "Walker2d-50-D2",
+    "HalfCheetah-50-C2",
+    "Hardcore-50-H2",
+    "HalfCheetah-50-D1",
+    "Hopper-50-D2",
+    "Walker2d-50-F2",
+    "HalfCheetah-max-E3",
+    "HalfCheetah-max-D1",
+    "Walker2d-80-H2",
+    "Hopper-80-H3",
+    "Humanoid-80-H2",
+    "HalfCheetah-max-G3",
+    "Walker2d-50-C3",
+    "Walker2d-50-E3",
+    "Humanoid-max-E1",
+    "Hopper-80-D1",
+    "Hardcore-80-G3",
+    "Walker2d-max-E3",
+    "Humanoid-80-H3",
+    "Hardcore-max-H3",
+    "Hardcore-max-D1",
+    "Walker2d-50-H2",
+    "Walker2d-50-H3",
+    "Walker2d-max-C2",
+    "Walker2d-80-D3",
+    "Humanoid-max-D3",
+    "Humanoid-max-H2",
+    "Hopper-80-D2",
+    "Hardcore-80-C1",
+    "Humanoid-80-H1",
+    "Hopper-50-G3",
+    "Hardcore-80-E1",
+    "Humanoid-80-G3",
+    "Humanoid-50-C3",
+    "Hopper-50-E1",
+    "Walker2d-80-F2",
+    "Hardcore-80-C2",
+    "Hardcore-max-D2",
+    "Hardcore-max-F2",
+    "Hopper-50-F1",
+    "Hopper-80-E3",
+    "Hardcore-50-C1",
+    "HalfCheetah-50-F2",
+    "Humanoid-max-D2",
+    "Hardcore-80-H3",
+    "Humanoid-max-C1",
+    "HalfCheetah-max-C1",
+    "Hopper-50-E3",
+    "HalfCheetah-max-G2",
+    "Hardcore-50-D1",
+    "Hardcore-50-H3",
+    "Hardcore-80-G2",
+    "Humanoid-80-F2",
+    "Hardcore-max-H2",
+    "Humanoid-50-G2",
+    "Hardcore-50-C2",
+    "HalfCheetah-max-H1",
+    "Humanoid-80-G1",
+    "Humanoid-80-F1",
+    "Walker2d-80-G1",
+    "Humanoid-max-F3",
+    "Hardcore-80-F2",
+    "Hopper-80-F3",
+    "Humanoid-50-H3",
+    "Hardcore-max-C1",
+    "Hardcore-50-H1",
+    "Humanoid-50-H2",
+    "Hopper-max-C2",
+    "Walker2d-max-F1",
+    "Humanoid-50-G1",
+    "Hardcore-80-G1",
+    "Hardcore-80-H2",
+    "Walker2d-50-F3",
+    "Walker2d-80-G2",
+    "Walker2d-50-C2",
+    "Hopper-max-H2",
+    "Humanoid-50-D3",
+    "Walker2d-max-E2",
+    "HalfCheetah-50-D2",
+    "Walker2d-max-D2",
+    "Hopper-max-F2",
+    "Humanoid-max-C3",
+    "HalfCheetah-max-F3",
+    "Humanoid-50-E3",
+    "Hardcore-50-G3",
+    "Hopper-80-G2",
+    "Hopper-max-D2",
+    "Hopper-50-C1",
+    "Hardcore-max-G1",
+    "Humanoid-80-D2",
+    "Humanoid-80-C2",
+    "Hopper-80-E1",
+    "HalfCheetah-80-G1",
+    "Hardcore-max-E1",
+    "Hardcore-max-E2",
+    "Hopper-80-H2",
+    "Hopper-50-C2",
+    "Walker2d-max-G3",
+    "HalfCheetah-50-H1",
+    "Humanoid-50-C1",
+    "HalfCheetah-50-F1",
+    "Humanoid-80-D1",
+    "HalfCheetah-80-G3",
+    "HalfCheetah-max-E2",
+    "Hopper-max-F1",
+    "HalfCheetah-max-C3",
+    "Hardcore-max-C2",
+    "Hopper-max-G2",
+    "HalfCheetah-max-D3",
+    "Humanoid-max-C2",
+    "Humanoid-80-E2",
+    "Hardcore-80-D3",
+    "Hardcore-80-F1",
+    "Hopper-max-D3",
+    "HalfCheetah-max-C2",
+    "Hardcore-max-D3",
+    "Walker2d-50-H1",
+    "Hopper-max-H3",
+    "Hopper-max-G1",
+    "HalfCheetah-50-G2",
+    "Walker2d-80-D2",
+    "HalfCheetah-80-H3",
+    "Humanoid-50-G3",
+    "Walker2d-80-F3",
+    "Hopper-80-F1",
+    "Hardcore-50-G2",
+    "Humanoid-50-E2",
+    "HalfCheetah-80-D2",
+    "Walker2d-max-H2",
+    "Hopper-50-D1",
+    "Hopper-50-H1",
+    "HalfCheetah-50-G1",
+    "HalfCheetah-80-F3",
+    "Hardcore-max-G3",
+    "HalfCheetah-max-G1",
+    "Walker2d-50-G2",
+    "Walker2d-50-C1",
+    "Hardcore-50-E2",
+    "Hardcore-80-H1",
+    "HalfCheetah-80-E1",
+    "Humanoid-50-D1",
+    "Hardcore-max-F1",
+    "HalfCheetah-50-H2",
+    "HalfCheetah-max-E1",
+    "Walker2d-80-G3",
+    "Walker2d-80-C3",
+    "HalfCheetah-max-D2",
+    "HalfCheetah-80-H2",
+    "Walker2d-max-F3",
+    "Walker2d-max-F2",
+    "HalfCheetah-80-E2",
+    "HalfCheetah-80-H1",
+    "Hardcore-max-E3",
+    "Hopper-80-C1",
+    "Walker2d-max-D1",
+    "HalfCheetah-max-F2",
+    "Humanoid-max-G1",
+    "Humanoid-50-F1",
+    "Hopper-80-C2",
+    "Hopper-max-H1",
+    "Humanoid-80-F3",
+    "Hopper-50-F3",
+    "HalfCheetah-max-H2",
+    "Hardcore-max-H1",
+    "Hardcore-50-E1",
+    "Hopper-50-G2",
+    "Humanoid-80-E3",
+    "Hopper-80-C3",
+    "Hopper-max-D1",
+    "Hopper-50-H3",
+    "Humanoid-50-F3",
+    "Humanoid-80-G2",
+    "Walker2d-max-G2",
+    "Hardcore-50-F1",
+    "Humanoid-max-G2",
+    "HalfCheetah-80-D1",
+    "Hardcore-80-F3",
+    "Humanoid-50-H1",
+    "Humanoid-max-D1",
+    "HalfCheetah-80-C1",
+    "HalfCheetah-80-E3",
+    "Hardcore-50-G1",
+    "Humanoid-max-H3",
+    "Walker2d-50-E2",
+    "HalfCheetah-50-G3",
+    "Walker2d-50-D1",
+    "Walker2d-max-H3",
+    "HalfCheetah-50-E1",
+    "Hopper-max-E3",
+    "Walker2d-50-G3",
+    "Walker2d-max-C1",
+    "Walker2d-80-E1",
+    "Hopper-max-E1",
+    "HalfCheetah-50-C1",
+    "HalfCheetah-50-C3",
+    "Hopper-80-G3"
+  ],
+  "seeds": [
+    862071,
+    862072,
+    862073,
+    862074,
+    862075,
+    862076,
+    862077,
+    862078,
+    862079,
+    862080,
+    862081,
+    862082,
+    862083,
+    862084,
+    862085,
+    862086,
+    862087,
+    862088,
+    862089,
+    862090,
+    862091,
+    862092,
+    862093,
+    862094,
+    862095,
+    862096,
+    862097,
+    862098,
+    862099,
+    862100
+  ],
+  "python": "3.12.15",
+  "packages": {
+    "gymnasium": "1.2.3",
+    "numpy": "2.5.5",
+    "mujoco": "3.3.7",
+    "Box2D": "2.3.10",
+    "pygame": "2.6.1"
+  },
+  "control_seed_prefix": 721331,
+  "source": {
+    "shared_runner/__init__.py": "2b4e78d0ba9fabcbbbb9404d60d38449b2995581513edfb76fbde1d453091532",
+    "shared_runner/envs.py": "41f7949dc96c6760f73105bb2baf58bd0edddf32d3f2756ce726effa359805d4",
+    "shared_runner/policy.py": "0e8d3f89147607adc74b7f76c4c461431c62dbdd879fa7df4b047c6e112d15c5",
+    "shared_runner/storage.py": "25566dc04ebb77a52e10c3f123c1f1b3e04d307163a495a00f11939b1e79fabb",
+    "shared_runner/evaluation.py": "208327bc76ec7bb97145e84b56caaff489319ef3963dc109f9e716256d14f8e6",
+    "shared_runner/training_config.py": "e95cc42ebc3c5b4caf309ab294d9fa97bd1f3b26053e052a0ac00039c6f4ce2d",
+    "shared_runner/sources.py": "fafe9e3da25cbe52e0ae1554d679932ebd0b3c19c8693d8dc260f38f6cabf34f",
+    "halfcheetah_td3/weights_model.py": "51ed872a47bf692157af2c432f71b347fa58e76032acfe15826898245d736439",
+    "experiments/astra-high-270/code/coordinator.py": "ab3dab56e6673517560c84b09529d1167425951a0ad2693f4ee6743746143fac",
+    "experiments/astra-high-270/code/policies.py": "8946b1184fdfc37cfa9bfb715c342f4861d70622e76993ce42cceabb1c7ef75f",
+    "experiments/astra-high-270/code/report.py": "d384750edf5ef726bc2aab5933aa948b0d58eb24b41e8b56bd0b40ed5e2f7fc5",
+    "experiments/astra-high-270/code/score.py": "159712118aa3117080c49c551a97649d93d02bdac6dae6aa00aeb34638db23f2",
+    "experiments/astra-high-270/code/study.py": "44bad868ee2e2f683ac046b26a875570bd34bfdc558f5e82a61f5008c248186c",
+    "experiments/astra-high-270/code/test_study.py": "dd1e598a5420eae71c76f401c66121026999dda2dbc29932ab4e1f42bcd48e60"
+  },
+  "teachers": {
+    "HalfCheetah": {
+      "env": "HalfCheetah-v5",
+      "widths": [
+        17,
+        400,
+        300,
+        6
+      ],
+      "parameters": 129306,
+      "horizon": 1000,
+      "sha256": "718a71234a5cf83185358e9e88a400bc6eb7ad5c1f1772ffcc6a2131f47f0d94",
+      "interface_sha256": "5022ffcfcde104bfebda5fd222bf4e925977029a5d79ba28e386988cba12690a"
+    },
+    "Hopper": {
+      "env": "Hopper-v5",
+      "widths": [
+        11,
+        256,
+        256,
+        3
+      ],
+      "parameters": 69635,
+      "horizon": 1000,
+      "sha256": "091e1c431985361acd7411572f19d3b96ac5df15f38415c1973ac59d72bfa5af",
+      "interface_sha256": "c01b32f3fb2828c27b7764590be5c8c781c85548cdc46478ea9fae62bee6f13f"
+    },
+    "Walker2d": {
+      "env": "Walker2d-v5",
+      "widths": [
+        17,
+        256,
+        256,
+        6
+      ],
+      "parameters": 71942,
+      "horizon": 1000,
+      "sha256": "284ef515f42114bbd84a344b4b7c4d9f67ea46f372fa3bcb58d2dfc3c21a2a22",
+      "interface_sha256": "7f1b32011f3362ea56f912f6bc88c8f5c296b378f2d424227553e6f6acf9faec"
+    },
+    "Humanoid": {
+      "env": "Humanoid-v5",
+      "widths": [
+        348,
+        256,
+        256,
+        17
+      ],
+      "parameters": 159505,
+      "horizon": 1000,
+      "sha256": "f77b064077c87e1df92c80e9b16bca6afbb60e28ffbb7cbae9d07c8e4fe1a25f",
+      "interface_sha256": "e6fd1386e8b0bd9cc65ccf7e213f5e6e20a58158a44d3366ece4b3c82b4f6bb7"
+    },
+    "Hardcore": {
+      "env": "BipedalWalkerHardcore-v3",
+      "widths": [
+        24,
+        400,
+        300,
+        4
+      ],
+      "parameters": 131504,
+      "horizon": 2000,
+      "sha256": "5a563b9f39777ff41496bcf236dcb367d4aaceea9ea1cd65e088a37ba2b256f4",
+      "interface_sha256": "b20b1d65145d79581fcf73f4853865a852c85f695529d5832b7437310ae0660d"
+    }
+  },
+  "jobs": {
+    "HalfCheetah-50-C1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "2c86750907a6c98d1e9f9393fec966cbc1cdc43e4c2c2c2d5b1ded8acaba87fd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-C2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "2c86750907a6c98d1e9f9393fec966cbc1cdc43e4c2c2c2d5b1ded8acaba87fd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-C3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "2c86750907a6c98d1e9f9393fec966cbc1cdc43e4c2c2c2d5b1ded8acaba87fd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-D1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "d5e89ecc350dfb4ab14cc27c15d32024da75d0524382a3ca7e948284e78f5ccb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-D2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "d5e89ecc350dfb4ab14cc27c15d32024da75d0524382a3ca7e948284e78f5ccb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-D3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "d5e89ecc350dfb4ab14cc27c15d32024da75d0524382a3ca7e948284e78f5ccb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-E1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "1d9fd14d245ff6e9ba43c6580134c9c02b812ba5ebf63fce5295fdd21f4d6f20",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-E2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "1d9fd14d245ff6e9ba43c6580134c9c02b812ba5ebf63fce5295fdd21f4d6f20",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-E3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "1d9fd14d245ff6e9ba43c6580134c9c02b812ba5ebf63fce5295fdd21f4d6f20",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-F1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "6c5feedd8558bcbe551e139ee8162aa5209cba9d41c8b398598230f3309bee08",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-F2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "6c5feedd8558bcbe551e139ee8162aa5209cba9d41c8b398598230f3309bee08",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-F3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "6c5feedd8558bcbe551e139ee8162aa5209cba9d41c8b398598230f3309bee08",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-50-G1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "f2b44181a7a512e26cfa5f9133f67df828fb5ae17fa42620aecbee152fb33395",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-G2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "f2b44181a7a512e26cfa5f9133f67df828fb5ae17fa42620aecbee152fb33395",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-G3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "f2b44181a7a512e26cfa5f9133f67df828fb5ae17fa42620aecbee152fb33395",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-H1": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "41cb443e9d31aa47e74b0234b34b08daa42f1434e95777a0dd7437141e6857cd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-H2": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "41cb443e9d31aa47e74b0234b34b08daa42f1434e95777a0dd7437141e6857cd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-50-H3": {
+      "name": "HalfCheetah",
+      "band": "50",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        63360,
+        65946
+      ],
+      "prompt_sha256": "41cb443e9d31aa47e74b0234b34b08daa42f1434e95777a0dd7437141e6857cd",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-C1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "0786adeab9f12835bde78514cea88ed49d068e653ecc371ad725c89118f1d789",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-C2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "0786adeab9f12835bde78514cea88ed49d068e653ecc371ad725c89118f1d789",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-C3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "0786adeab9f12835bde78514cea88ed49d068e653ecc371ad725c89118f1d789",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-D1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "a55e8b5a10fa763bc7c332ce579b257e6ec881465c088bf68554474204069d0d",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-D2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "a55e8b5a10fa763bc7c332ce579b257e6ec881465c088bf68554474204069d0d",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-D3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "a55e8b5a10fa763bc7c332ce579b257e6ec881465c088bf68554474204069d0d",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-E1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "32027ccffb9fa8fca6d218e837aa5f446cf6d6389a3c1a079538024d9f9e6da5",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-E2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "32027ccffb9fa8fca6d218e837aa5f446cf6d6389a3c1a079538024d9f9e6da5",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-E3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "32027ccffb9fa8fca6d218e837aa5f446cf6d6389a3c1a079538024d9f9e6da5",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-F1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "901d58113f33e2f48ff68645bcf2871e1c2fc132884c40dfaa7a959049b6ffce",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-F2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "901d58113f33e2f48ff68645bcf2871e1c2fc132884c40dfaa7a959049b6ffce",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-F3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "901d58113f33e2f48ff68645bcf2871e1c2fc132884c40dfaa7a959049b6ffce",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-80-G1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "631abccdcbd3913957486847aa77065bf8c7b9a457ce6bf06b17ad7d1beeeed8",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-G2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "631abccdcbd3913957486847aa77065bf8c7b9a457ce6bf06b17ad7d1beeeed8",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-G3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "631abccdcbd3913957486847aa77065bf8c7b9a457ce6bf06b17ad7d1beeeed8",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-H1": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "24c74a90fac794779d0dc8732e91328dc05942c9992b03a6c6dd85a9d5f93e6f",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-H2": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "24c74a90fac794779d0dc8732e91328dc05942c9992b03a6c6dd85a9d5f93e6f",
+      "output": "selection.json"
+    },
+    "HalfCheetah-80-H3": {
+      "name": "HalfCheetah",
+      "band": "80",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        102152,
+        104737
+      ],
+      "prompt_sha256": "24c74a90fac794779d0dc8732e91328dc05942c9992b03a6c6dd85a9d5f93e6f",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-C1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "d78a82ecd111cddb259d97a7af464449590c99a1e78cda8f1b41514962337957",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-C2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "d78a82ecd111cddb259d97a7af464449590c99a1e78cda8f1b41514962337957",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-C3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "d78a82ecd111cddb259d97a7af464449590c99a1e78cda8f1b41514962337957",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-D1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "5354b49354c30e554e8469b8b23d7ad9db7a83716f88b8a15e653afb5eedc979",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-D2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "5354b49354c30e554e8469b8b23d7ad9db7a83716f88b8a15e653afb5eedc979",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-D3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "5354b49354c30e554e8469b8b23d7ad9db7a83716f88b8a15e653afb5eedc979",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-E1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "175082e32c473727d0983c14d9e50350e56407f6907629ffa037e94da187adec",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-E2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "175082e32c473727d0983c14d9e50350e56407f6907629ffa037e94da187adec",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-E3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "175082e32c473727d0983c14d9e50350e56407f6907629ffa037e94da187adec",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-F1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "9475bed43f177769d75d506a111ef0ba3ce7cfdd16b1c93eac9fef7f364f4dcb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-F2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "9475bed43f177769d75d506a111ef0ba3ce7cfdd16b1c93eac9fef7f364f4dcb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-F3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "9475bed43f177769d75d506a111ef0ba3ce7cfdd16b1c93eac9fef7f364f4dcb",
+      "output": "actor.txt"
+    },
+    "HalfCheetah-max-G1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "b08b9db333bba0c136bcfcbe0cf45bc3539540f758965b514c428c4878df8494",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-G2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "b08b9db333bba0c136bcfcbe0cf45bc3539540f758965b514c428c4878df8494",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-G3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "b08b9db333bba0c136bcfcbe0cf45bc3539540f758965b514c428c4878df8494",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-H1": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "481243bdc41571e14cb89231385a7d49dfae21966bd51277391362de248384d1",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-H2": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "481243bdc41571e14cb89231385a7d49dfae21966bd51277391362de248384d1",
+      "output": "selection.json"
+    },
+    "HalfCheetah-max-H3": {
+      "name": "HalfCheetah",
+      "band": "max",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        1,
+        129305
+      ],
+      "prompt_sha256": "481243bdc41571e14cb89231385a7d49dfae21966bd51277391362de248384d1",
+      "output": "selection.json"
+    },
+    "Hopper-50-C1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "4686e7ae5fd7ce9a9f1feb7c92a7b66b2af00f56bc3f3df6d1d93bb6fbf2842a",
+      "output": "selection.json"
+    },
+    "Hopper-50-C2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "4686e7ae5fd7ce9a9f1feb7c92a7b66b2af00f56bc3f3df6d1d93bb6fbf2842a",
+      "output": "selection.json"
+    },
+    "Hopper-50-C3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "4686e7ae5fd7ce9a9f1feb7c92a7b66b2af00f56bc3f3df6d1d93bb6fbf2842a",
+      "output": "selection.json"
+    },
+    "Hopper-50-D1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "be0ea9b3350d026a4582ac4b2e5a1ce9ecb8633f6dfa4f49ed3bd18d7c2bb277",
+      "output": "actor.txt"
+    },
+    "Hopper-50-D2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "be0ea9b3350d026a4582ac4b2e5a1ce9ecb8633f6dfa4f49ed3bd18d7c2bb277",
+      "output": "actor.txt"
+    },
+    "Hopper-50-D3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "be0ea9b3350d026a4582ac4b2e5a1ce9ecb8633f6dfa4f49ed3bd18d7c2bb277",
+      "output": "actor.txt"
+    },
+    "Hopper-50-E1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "264a8f2002092ce7dbd663d4f3ec696dbb5b514969a039d19972d3180baa5b94",
+      "output": "selection.json"
+    },
+    "Hopper-50-E2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "264a8f2002092ce7dbd663d4f3ec696dbb5b514969a039d19972d3180baa5b94",
+      "output": "selection.json"
+    },
+    "Hopper-50-E3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "264a8f2002092ce7dbd663d4f3ec696dbb5b514969a039d19972d3180baa5b94",
+      "output": "selection.json"
+    },
+    "Hopper-50-F1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "b6f1f59800b483f57603c800a6d55c15b37259150f799dadcf9eb08521c55b39",
+      "output": "actor.txt"
+    },
+    "Hopper-50-F2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "b6f1f59800b483f57603c800a6d55c15b37259150f799dadcf9eb08521c55b39",
+      "output": "actor.txt"
+    },
+    "Hopper-50-F3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "b6f1f59800b483f57603c800a6d55c15b37259150f799dadcf9eb08521c55b39",
+      "output": "actor.txt"
+    },
+    "Hopper-50-G1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "d553ec5b90e6e1f30765306d0bf58fe35ac83ea61f2940d23dc3bcf34979a95d",
+      "output": "selection.json"
+    },
+    "Hopper-50-G2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "d553ec5b90e6e1f30765306d0bf58fe35ac83ea61f2940d23dc3bcf34979a95d",
+      "output": "selection.json"
+    },
+    "Hopper-50-G3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "d553ec5b90e6e1f30765306d0bf58fe35ac83ea61f2940d23dc3bcf34979a95d",
+      "output": "selection.json"
+    },
+    "Hopper-50-H1": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "ca8958733e4b048e01a1f8b2dac159d5d31b4374a74706e7789a1a0c051a0ba7",
+      "output": "selection.json"
+    },
+    "Hopper-50-H2": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "ca8958733e4b048e01a1f8b2dac159d5d31b4374a74706e7789a1a0c051a0ba7",
+      "output": "selection.json"
+    },
+    "Hopper-50-H3": {
+      "name": "Hopper",
+      "band": "50",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        34122,
+        35513
+      ],
+      "prompt_sha256": "ca8958733e4b048e01a1f8b2dac159d5d31b4374a74706e7789a1a0c051a0ba7",
+      "output": "selection.json"
+    },
+    "Hopper-80-C1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "9ab6292052c0c9b909417ab89b9f48c77847dbc6193344acf6bdf4c5d8882768",
+      "output": "selection.json"
+    },
+    "Hopper-80-C2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "9ab6292052c0c9b909417ab89b9f48c77847dbc6193344acf6bdf4c5d8882768",
+      "output": "selection.json"
+    },
+    "Hopper-80-C3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "9ab6292052c0c9b909417ab89b9f48c77847dbc6193344acf6bdf4c5d8882768",
+      "output": "selection.json"
+    },
+    "Hopper-80-D1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "a387c14f550018c6d3fb5e1e30255118b393a07f345f7a3a0b741e735bf8738f",
+      "output": "actor.txt"
+    },
+    "Hopper-80-D2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "a387c14f550018c6d3fb5e1e30255118b393a07f345f7a3a0b741e735bf8738f",
+      "output": "actor.txt"
+    },
+    "Hopper-80-D3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "a387c14f550018c6d3fb5e1e30255118b393a07f345f7a3a0b741e735bf8738f",
+      "output": "actor.txt"
+    },
+    "Hopper-80-E1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "301e918c1618b74be2b94453a569efa0fb472277d6187672c1435427370ba39b",
+      "output": "selection.json"
+    },
+    "Hopper-80-E2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "301e918c1618b74be2b94453a569efa0fb472277d6187672c1435427370ba39b",
+      "output": "selection.json"
+    },
+    "Hopper-80-E3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "301e918c1618b74be2b94453a569efa0fb472277d6187672c1435427370ba39b",
+      "output": "selection.json"
+    },
+    "Hopper-80-F1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "ba726ad16a4d2c03940d47c29236c505c53609418f01e81a2c7451bd331cbe21",
+      "output": "actor.txt"
+    },
+    "Hopper-80-F2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "ba726ad16a4d2c03940d47c29236c505c53609418f01e81a2c7451bd331cbe21",
+      "output": "actor.txt"
+    },
+    "Hopper-80-F3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "ba726ad16a4d2c03940d47c29236c505c53609418f01e81a2c7451bd331cbe21",
+      "output": "actor.txt"
+    },
+    "Hopper-80-G1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "802e8c2d84b9a2783a2c1a8f82a8c7a078841556a61d43ace9cb8fc88dbb3a56",
+      "output": "selection.json"
+    },
+    "Hopper-80-G2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "802e8c2d84b9a2783a2c1a8f82a8c7a078841556a61d43ace9cb8fc88dbb3a56",
+      "output": "selection.json"
+    },
+    "Hopper-80-G3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "802e8c2d84b9a2783a2c1a8f82a8c7a078841556a61d43ace9cb8fc88dbb3a56",
+      "output": "selection.json"
+    },
+    "Hopper-80-H1": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "8955d6e6d81f9c05631e1d98cd440497d91a1530a88690b43ee729a9164c311e",
+      "output": "selection.json"
+    },
+    "Hopper-80-H2": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "8955d6e6d81f9c05631e1d98cd440497d91a1530a88690b43ee729a9164c311e",
+      "output": "selection.json"
+    },
+    "Hopper-80-H3": {
+      "name": "Hopper",
+      "band": "80",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        55012,
+        56404
+      ],
+      "prompt_sha256": "8955d6e6d81f9c05631e1d98cd440497d91a1530a88690b43ee729a9164c311e",
+      "output": "selection.json"
+    },
+    "Hopper-max-C1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "5de6608595b1506d8384f2c61229d5181ffdd3fa7bd29780845b50cc7ae56ca1",
+      "output": "selection.json"
+    },
+    "Hopper-max-C2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "5de6608595b1506d8384f2c61229d5181ffdd3fa7bd29780845b50cc7ae56ca1",
+      "output": "selection.json"
+    },
+    "Hopper-max-C3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "5de6608595b1506d8384f2c61229d5181ffdd3fa7bd29780845b50cc7ae56ca1",
+      "output": "selection.json"
+    },
+    "Hopper-max-D1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "b814ab9b7a01dbfb5abaf8496055c2c49c3e8502523026931e0576d39d919f34",
+      "output": "actor.txt"
+    },
+    "Hopper-max-D2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "b814ab9b7a01dbfb5abaf8496055c2c49c3e8502523026931e0576d39d919f34",
+      "output": "actor.txt"
+    },
+    "Hopper-max-D3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "b814ab9b7a01dbfb5abaf8496055c2c49c3e8502523026931e0576d39d919f34",
+      "output": "actor.txt"
+    },
+    "Hopper-max-E1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "548fc4fefaf21e5d2f6f7809421caabb563fe042d4cff141887502ab7af313c7",
+      "output": "selection.json"
+    },
+    "Hopper-max-E2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "548fc4fefaf21e5d2f6f7809421caabb563fe042d4cff141887502ab7af313c7",
+      "output": "selection.json"
+    },
+    "Hopper-max-E3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "548fc4fefaf21e5d2f6f7809421caabb563fe042d4cff141887502ab7af313c7",
+      "output": "selection.json"
+    },
+    "Hopper-max-F1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "78c4516eabdb34277e43e71ee0e7ddf0ab8945a200676d0bffdf77d7d54f5be8",
+      "output": "actor.txt"
+    },
+    "Hopper-max-F2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "78c4516eabdb34277e43e71ee0e7ddf0ab8945a200676d0bffdf77d7d54f5be8",
+      "output": "actor.txt"
+    },
+    "Hopper-max-F3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "78c4516eabdb34277e43e71ee0e7ddf0ab8945a200676d0bffdf77d7d54f5be8",
+      "output": "actor.txt"
+    },
+    "Hopper-max-G1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "0ab0a46604d3478e5c5520ed1897d8d6b9305ab9221b95828feb8023262a9b9e",
+      "output": "selection.json"
+    },
+    "Hopper-max-G2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "0ab0a46604d3478e5c5520ed1897d8d6b9305ab9221b95828feb8023262a9b9e",
+      "output": "selection.json"
+    },
+    "Hopper-max-G3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "0ab0a46604d3478e5c5520ed1897d8d6b9305ab9221b95828feb8023262a9b9e",
+      "output": "selection.json"
+    },
+    "Hopper-max-H1": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "6e8d11a7fb85c289f764147c0c361ce0a9711ac86c35519b8272235d8b788c80",
+      "output": "selection.json"
+    },
+    "Hopper-max-H2": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "6e8d11a7fb85c289f764147c0c361ce0a9711ac86c35519b8272235d8b788c80",
+      "output": "selection.json"
+    },
+    "Hopper-max-H3": {
+      "name": "Hopper",
+      "band": "max",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        1,
+        69634
+      ],
+      "prompt_sha256": "6e8d11a7fb85c289f764147c0c361ce0a9711ac86c35519b8272235d8b788c80",
+      "output": "selection.json"
+    },
+    "Walker2d-50-C1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "aeeaa780de1d25b619553c0c14a834148c6ba4d1178a4f259201225d81ffd2d3",
+      "output": "selection.json"
+    },
+    "Walker2d-50-C2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "aeeaa780de1d25b619553c0c14a834148c6ba4d1178a4f259201225d81ffd2d3",
+      "output": "selection.json"
+    },
+    "Walker2d-50-C3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "aeeaa780de1d25b619553c0c14a834148c6ba4d1178a4f259201225d81ffd2d3",
+      "output": "selection.json"
+    },
+    "Walker2d-50-D1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "0b3a04a33dc8bb9fb056aa07908eda0c11391a23d82ba2bce2e5c848d925b4a3",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-D2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "0b3a04a33dc8bb9fb056aa07908eda0c11391a23d82ba2bce2e5c848d925b4a3",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-D3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "0b3a04a33dc8bb9fb056aa07908eda0c11391a23d82ba2bce2e5c848d925b4a3",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-E1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "f2f19e9c01b19558e67b6ada418c1fee60af223c7b3664b090afeab66f302937",
+      "output": "selection.json"
+    },
+    "Walker2d-50-E2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "f2f19e9c01b19558e67b6ada418c1fee60af223c7b3664b090afeab66f302937",
+      "output": "selection.json"
+    },
+    "Walker2d-50-E3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "f2f19e9c01b19558e67b6ada418c1fee60af223c7b3664b090afeab66f302937",
+      "output": "selection.json"
+    },
+    "Walker2d-50-F1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "395c47ede7a76d819ffa5490b0fcf71e4cdd413790261431c11fd65840cbc498",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-F2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "395c47ede7a76d819ffa5490b0fcf71e4cdd413790261431c11fd65840cbc498",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-F3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "395c47ede7a76d819ffa5490b0fcf71e4cdd413790261431c11fd65840cbc498",
+      "output": "actor.txt"
+    },
+    "Walker2d-50-G1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "cc2cd24b0e5a153379e8271fcfe0079cf18990887c99dd095ad0b112d4f8da6f",
+      "output": "selection.json"
+    },
+    "Walker2d-50-G2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "cc2cd24b0e5a153379e8271fcfe0079cf18990887c99dd095ad0b112d4f8da6f",
+      "output": "selection.json"
+    },
+    "Walker2d-50-G3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "cc2cd24b0e5a153379e8271fcfe0079cf18990887c99dd095ad0b112d4f8da6f",
+      "output": "selection.json"
+    },
+    "Walker2d-50-H1": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "023ef7c89872ec9812b92306f636f54e5ff2776ecb7c5361f3c702c561db4593",
+      "output": "selection.json"
+    },
+    "Walker2d-50-H2": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "023ef7c89872ec9812b92306f636f54e5ff2776ecb7c5361f3c702c561db4593",
+      "output": "selection.json"
+    },
+    "Walker2d-50-H3": {
+      "name": "Walker2d",
+      "band": "50",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        35252,
+        36690
+      ],
+      "prompt_sha256": "023ef7c89872ec9812b92306f636f54e5ff2776ecb7c5361f3c702c561db4593",
+      "output": "selection.json"
+    },
+    "Walker2d-80-C1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "299b8526e9956baea95c63f8649fb3c33892832dfc8dea61ac932314554a7ce3",
+      "output": "selection.json"
+    },
+    "Walker2d-80-C2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "299b8526e9956baea95c63f8649fb3c33892832dfc8dea61ac932314554a7ce3",
+      "output": "selection.json"
+    },
+    "Walker2d-80-C3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "299b8526e9956baea95c63f8649fb3c33892832dfc8dea61ac932314554a7ce3",
+      "output": "selection.json"
+    },
+    "Walker2d-80-D1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "49be147905a10d23807e190977f801e06ba683ecd799f7449beb9cb7a5012ece",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-D2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "49be147905a10d23807e190977f801e06ba683ecd799f7449beb9cb7a5012ece",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-D3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "49be147905a10d23807e190977f801e06ba683ecd799f7449beb9cb7a5012ece",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-E1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "af9862c183a71fe709774257c40762702e03b844e92925dacfa3d80c2eee6c40",
+      "output": "selection.json"
+    },
+    "Walker2d-80-E2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "af9862c183a71fe709774257c40762702e03b844e92925dacfa3d80c2eee6c40",
+      "output": "selection.json"
+    },
+    "Walker2d-80-E3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "af9862c183a71fe709774257c40762702e03b844e92925dacfa3d80c2eee6c40",
+      "output": "selection.json"
+    },
+    "Walker2d-80-F1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "95d16980499612d2e60e5f8d518c88a9d1488a52e076c71fb0328a67c0f3c496",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-F2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "95d16980499612d2e60e5f8d518c88a9d1488a52e076c71fb0328a67c0f3c496",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-F3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "95d16980499612d2e60e5f8d518c88a9d1488a52e076c71fb0328a67c0f3c496",
+      "output": "actor.txt"
+    },
+    "Walker2d-80-G1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "75427353f9f6bd209fe0925339b81f5107165fb1084ebbb05cf4849e3a120769",
+      "output": "selection.json"
+    },
+    "Walker2d-80-G2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "75427353f9f6bd209fe0925339b81f5107165fb1084ebbb05cf4849e3a120769",
+      "output": "selection.json"
+    },
+    "Walker2d-80-G3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "75427353f9f6bd209fe0925339b81f5107165fb1084ebbb05cf4849e3a120769",
+      "output": "selection.json"
+    },
+    "Walker2d-80-H1": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "66bd3750684eca00e9fec4d94da17db92fe0e6c6a0039859d5ca758d9f7ec34e",
+      "output": "selection.json"
+    },
+    "Walker2d-80-H2": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "66bd3750684eca00e9fec4d94da17db92fe0e6c6a0039859d5ca758d9f7ec34e",
+      "output": "selection.json"
+    },
+    "Walker2d-80-H3": {
+      "name": "Walker2d",
+      "band": "80",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        56835,
+        58273
+      ],
+      "prompt_sha256": "66bd3750684eca00e9fec4d94da17db92fe0e6c6a0039859d5ca758d9f7ec34e",
+      "output": "selection.json"
+    },
+    "Walker2d-max-C1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "3967bb9429189775b55a67cd1adf93e14621af2d7c702b5f263a55e653fd4593",
+      "output": "selection.json"
+    },
+    "Walker2d-max-C2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "3967bb9429189775b55a67cd1adf93e14621af2d7c702b5f263a55e653fd4593",
+      "output": "selection.json"
+    },
+    "Walker2d-max-C3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "3967bb9429189775b55a67cd1adf93e14621af2d7c702b5f263a55e653fd4593",
+      "output": "selection.json"
+    },
+    "Walker2d-max-D1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "7035624399aaf84f2d11efc5a5c7a82200c980ef67b129636de3f705f33347b9",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-D2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "7035624399aaf84f2d11efc5a5c7a82200c980ef67b129636de3f705f33347b9",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-D3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "7035624399aaf84f2d11efc5a5c7a82200c980ef67b129636de3f705f33347b9",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-E1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "71e109f4c638543ee1e4582aae0c48dfc37fd11ad0402e98c0f9749bb1937d1a",
+      "output": "selection.json"
+    },
+    "Walker2d-max-E2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "71e109f4c638543ee1e4582aae0c48dfc37fd11ad0402e98c0f9749bb1937d1a",
+      "output": "selection.json"
+    },
+    "Walker2d-max-E3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "71e109f4c638543ee1e4582aae0c48dfc37fd11ad0402e98c0f9749bb1937d1a",
+      "output": "selection.json"
+    },
+    "Walker2d-max-F1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "e2e9f5f5c2394057c75fd9c3142df49893126f5d4dce5d5696b6765ada247d6a",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-F2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "e2e9f5f5c2394057c75fd9c3142df49893126f5d4dce5d5696b6765ada247d6a",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-F3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "e2e9f5f5c2394057c75fd9c3142df49893126f5d4dce5d5696b6765ada247d6a",
+      "output": "actor.txt"
+    },
+    "Walker2d-max-G1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "d5826da9908d4c2341aa0d7b0c4d7272da4c4b8b68c4aa98cda6455f02f244ed",
+      "output": "selection.json"
+    },
+    "Walker2d-max-G2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "d5826da9908d4c2341aa0d7b0c4d7272da4c4b8b68c4aa98cda6455f02f244ed",
+      "output": "selection.json"
+    },
+    "Walker2d-max-G3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "d5826da9908d4c2341aa0d7b0c4d7272da4c4b8b68c4aa98cda6455f02f244ed",
+      "output": "selection.json"
+    },
+    "Walker2d-max-H1": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "ce6ae28d16aba03f4a133bab8a5255e4ea53e149323aecbb5a9893ae32a3bfa7",
+      "output": "selection.json"
+    },
+    "Walker2d-max-H2": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "ce6ae28d16aba03f4a133bab8a5255e4ea53e149323aecbb5a9893ae32a3bfa7",
+      "output": "selection.json"
+    },
+    "Walker2d-max-H3": {
+      "name": "Walker2d",
+      "band": "max",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        1,
+        71941
+      ],
+      "prompt_sha256": "ce6ae28d16aba03f4a133bab8a5255e4ea53e149323aecbb5a9893ae32a3bfa7",
+      "output": "selection.json"
+    },
+    "Humanoid-50-C1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "55052a08a56fec72009fc98fa22d97167a0fa067568f7ef51a9d0f1c0f385927",
+      "output": "selection.json"
+    },
+    "Humanoid-50-C2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "55052a08a56fec72009fc98fa22d97167a0fa067568f7ef51a9d0f1c0f385927",
+      "output": "selection.json"
+    },
+    "Humanoid-50-C3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "55052a08a56fec72009fc98fa22d97167a0fa067568f7ef51a9d0f1c0f385927",
+      "output": "selection.json"
+    },
+    "Humanoid-50-D1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "54a1b7a3fe6d91d9ef895d0ec5ea6dba7bc6347097fb70f24cef54e1ae064b67",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-D2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "54a1b7a3fe6d91d9ef895d0ec5ea6dba7bc6347097fb70f24cef54e1ae064b67",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-D3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "54a1b7a3fe6d91d9ef895d0ec5ea6dba7bc6347097fb70f24cef54e1ae064b67",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-E1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "53a7ec5b35286947a88d2b62bd47278e9f5fd93d587f82e8db4fe902e4207ec3",
+      "output": "selection.json"
+    },
+    "Humanoid-50-E2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "53a7ec5b35286947a88d2b62bd47278e9f5fd93d587f82e8db4fe902e4207ec3",
+      "output": "selection.json"
+    },
+    "Humanoid-50-E3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "53a7ec5b35286947a88d2b62bd47278e9f5fd93d587f82e8db4fe902e4207ec3",
+      "output": "selection.json"
+    },
+    "Humanoid-50-F1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "f07f6cd7e7d75eb6d1fda57eaa2488b7cb71b60fe747b702a39508a4187e46a2",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-F2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "f07f6cd7e7d75eb6d1fda57eaa2488b7cb71b60fe747b702a39508a4187e46a2",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-F3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "f07f6cd7e7d75eb6d1fda57eaa2488b7cb71b60fe747b702a39508a4187e46a2",
+      "output": "actor.txt"
+    },
+    "Humanoid-50-G1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "336c8fc5add265c231e0b94d1342157d5e2b7ade1921238b0ad99607d8553ce9",
+      "output": "selection.json"
+    },
+    "Humanoid-50-G2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "336c8fc5add265c231e0b94d1342157d5e2b7ade1921238b0ad99607d8553ce9",
+      "output": "selection.json"
+    },
+    "Humanoid-50-G3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "336c8fc5add265c231e0b94d1342157d5e2b7ade1921238b0ad99607d8553ce9",
+      "output": "selection.json"
+    },
+    "Humanoid-50-H1": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "95ab6ba002c4639ac27dd8e669265e3529b6ac5d1c546c79646eed899310c626",
+      "output": "selection.json"
+    },
+    "Humanoid-50-H2": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "95ab6ba002c4639ac27dd8e669265e3529b6ac5d1c546c79646eed899310c626",
+      "output": "selection.json"
+    },
+    "Humanoid-50-H3": {
+      "name": "Humanoid",
+      "band": "50",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        78158,
+        81347
+      ],
+      "prompt_sha256": "95ab6ba002c4639ac27dd8e669265e3529b6ac5d1c546c79646eed899310c626",
+      "output": "selection.json"
+    },
+    "Humanoid-80-C1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d070b674ce9f062a623384b4df3c9826a829a9fed28f4ace9480b046c94da635",
+      "output": "selection.json"
+    },
+    "Humanoid-80-C2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d070b674ce9f062a623384b4df3c9826a829a9fed28f4ace9480b046c94da635",
+      "output": "selection.json"
+    },
+    "Humanoid-80-C3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d070b674ce9f062a623384b4df3c9826a829a9fed28f4ace9480b046c94da635",
+      "output": "selection.json"
+    },
+    "Humanoid-80-D1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "4290f00fa852e2e6837add96c9fc5db065385ac1bf7ecf1011f1069639f92437",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-D2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "4290f00fa852e2e6837add96c9fc5db065385ac1bf7ecf1011f1069639f92437",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-D3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "4290f00fa852e2e6837add96c9fc5db065385ac1bf7ecf1011f1069639f92437",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-E1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "3a6858c6715145a540e3fcf12f41b4aa60014c28bcc3d8c278dea6165aaab68c",
+      "output": "selection.json"
+    },
+    "Humanoid-80-E2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "3a6858c6715145a540e3fcf12f41b4aa60014c28bcc3d8c278dea6165aaab68c",
+      "output": "selection.json"
+    },
+    "Humanoid-80-E3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "3a6858c6715145a540e3fcf12f41b4aa60014c28bcc3d8c278dea6165aaab68c",
+      "output": "selection.json"
+    },
+    "Humanoid-80-F1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "f657331aa89415e99a54f6038fdd2f0407d2d12fca8a71623331a1cd7a43c722",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-F2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "f657331aa89415e99a54f6038fdd2f0407d2d12fca8a71623331a1cd7a43c722",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-F3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "f657331aa89415e99a54f6038fdd2f0407d2d12fca8a71623331a1cd7a43c722",
+      "output": "actor.txt"
+    },
+    "Humanoid-80-G1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "176d77412f909932cf2b61e24d39a874982841e52a7b8443bdf50dedbf9a97c8",
+      "output": "selection.json"
+    },
+    "Humanoid-80-G2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "176d77412f909932cf2b61e24d39a874982841e52a7b8443bdf50dedbf9a97c8",
+      "output": "selection.json"
+    },
+    "Humanoid-80-G3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "176d77412f909932cf2b61e24d39a874982841e52a7b8443bdf50dedbf9a97c8",
+      "output": "selection.json"
+    },
+    "Humanoid-80-H1": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d082da0b8f6052ebab2595abaf3dd32b8e0b9c488308525c8ef546e5c0493e56",
+      "output": "selection.json"
+    },
+    "Humanoid-80-H2": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d082da0b8f6052ebab2595abaf3dd32b8e0b9c488308525c8ef546e5c0493e56",
+      "output": "selection.json"
+    },
+    "Humanoid-80-H3": {
+      "name": "Humanoid",
+      "band": "80",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        126009,
+        129199
+      ],
+      "prompt_sha256": "d082da0b8f6052ebab2595abaf3dd32b8e0b9c488308525c8ef546e5c0493e56",
+      "output": "selection.json"
+    },
+    "Humanoid-max-C1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "c9431b276c37a847eedd256201a23737f0195efc434fa2be170c556e9acbfbf4",
+      "output": "selection.json"
+    },
+    "Humanoid-max-C2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "c9431b276c37a847eedd256201a23737f0195efc434fa2be170c556e9acbfbf4",
+      "output": "selection.json"
+    },
+    "Humanoid-max-C3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "c9431b276c37a847eedd256201a23737f0195efc434fa2be170c556e9acbfbf4",
+      "output": "selection.json"
+    },
+    "Humanoid-max-D1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0b09e18254347999e250a97cd2be7ebcd43c2478e35e07e85a2b37d639c2cd4a",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-D2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0b09e18254347999e250a97cd2be7ebcd43c2478e35e07e85a2b37d639c2cd4a",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-D3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0b09e18254347999e250a97cd2be7ebcd43c2478e35e07e85a2b37d639c2cd4a",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-E1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0c9a0f09e29b45afbadcfc8106220495afa668d9471205ada6fd95b70b92c155",
+      "output": "selection.json"
+    },
+    "Humanoid-max-E2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0c9a0f09e29b45afbadcfc8106220495afa668d9471205ada6fd95b70b92c155",
+      "output": "selection.json"
+    },
+    "Humanoid-max-E3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0c9a0f09e29b45afbadcfc8106220495afa668d9471205ada6fd95b70b92c155",
+      "output": "selection.json"
+    },
+    "Humanoid-max-F1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0be2cf3527c6467734d5f2d2f27eaee371b7e0a2c9e27d46dc8ab21ea22efc46",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-F2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0be2cf3527c6467734d5f2d2f27eaee371b7e0a2c9e27d46dc8ab21ea22efc46",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-F3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "0be2cf3527c6467734d5f2d2f27eaee371b7e0a2c9e27d46dc8ab21ea22efc46",
+      "output": "actor.txt"
+    },
+    "Humanoid-max-G1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "8fd21b5b3b2cc598836215666c00bd01715d18a85a1253f357f31423eefd8dfa",
+      "output": "selection.json"
+    },
+    "Humanoid-max-G2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "8fd21b5b3b2cc598836215666c00bd01715d18a85a1253f357f31423eefd8dfa",
+      "output": "selection.json"
+    },
+    "Humanoid-max-G3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "8fd21b5b3b2cc598836215666c00bd01715d18a85a1253f357f31423eefd8dfa",
+      "output": "selection.json"
+    },
+    "Humanoid-max-H1": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "bd103aa1d55f91809a8326e96202eda8753ae723820f0841fa85a3ef123c3a61",
+      "output": "selection.json"
+    },
+    "Humanoid-max-H2": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "bd103aa1d55f91809a8326e96202eda8753ae723820f0841fa85a3ef123c3a61",
+      "output": "selection.json"
+    },
+    "Humanoid-max-H3": {
+      "name": "Humanoid",
+      "band": "max",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        1,
+        159504
+      ],
+      "prompt_sha256": "bd103aa1d55f91809a8326e96202eda8753ae723820f0841fa85a3ef123c3a61",
+      "output": "selection.json"
+    },
+    "Hardcore-50-C1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "9cf85bb383196237e313271b02882c9646b966e5eaaa034ebb750a05737c13dd",
+      "output": "selection.json"
+    },
+    "Hardcore-50-C2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "9cf85bb383196237e313271b02882c9646b966e5eaaa034ebb750a05737c13dd",
+      "output": "selection.json"
+    },
+    "Hardcore-50-C3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "9cf85bb383196237e313271b02882c9646b966e5eaaa034ebb750a05737c13dd",
+      "output": "selection.json"
+    },
+    "Hardcore-50-D1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "be9d6a7604b1a40ff2929618b62856cf4a4fc586a6b593616f40ce917262dad1",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-D2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "be9d6a7604b1a40ff2929618b62856cf4a4fc586a6b593616f40ce917262dad1",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-D3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "be9d6a7604b1a40ff2929618b62856cf4a4fc586a6b593616f40ce917262dad1",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-E1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "0ae571a904db6a211b62a18431d84071d17cfedb4c5324446acfe3a5fff26afe",
+      "output": "selection.json"
+    },
+    "Hardcore-50-E2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "0ae571a904db6a211b62a18431d84071d17cfedb4c5324446acfe3a5fff26afe",
+      "output": "selection.json"
+    },
+    "Hardcore-50-E3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "0ae571a904db6a211b62a18431d84071d17cfedb4c5324446acfe3a5fff26afe",
+      "output": "selection.json"
+    },
+    "Hardcore-50-F1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "dc5fb470f7f4ae5c4b0073caefe88e67457b67a8b1888f2b220ea58e8e282a9d",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-F2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "dc5fb470f7f4ae5c4b0073caefe88e67457b67a8b1888f2b220ea58e8e282a9d",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-F3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "dc5fb470f7f4ae5c4b0073caefe88e67457b67a8b1888f2b220ea58e8e282a9d",
+      "output": "actor.txt"
+    },
+    "Hardcore-50-G1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "40b5bbe18a6e10db3a1101051283d28e54755eb16dc7338b49ca73897f042ac5",
+      "output": "selection.json"
+    },
+    "Hardcore-50-G2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "40b5bbe18a6e10db3a1101051283d28e54755eb16dc7338b49ca73897f042ac5",
+      "output": "selection.json"
+    },
+    "Hardcore-50-G3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "40b5bbe18a6e10db3a1101051283d28e54755eb16dc7338b49ca73897f042ac5",
+      "output": "selection.json"
+    },
+    "Hardcore-50-H1": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "2b7d9787e1d0feb2bad001e63cf39750a62ee3d65aba882cba411c848ee17cc1",
+      "output": "selection.json"
+    },
+    "Hardcore-50-H2": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "2b7d9787e1d0feb2bad001e63cf39750a62ee3d65aba882cba411c848ee17cc1",
+      "output": "selection.json"
+    },
+    "Hardcore-50-H3": {
+      "name": "Hardcore",
+      "band": "50",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        64437,
+        67067
+      ],
+      "prompt_sha256": "2b7d9787e1d0feb2bad001e63cf39750a62ee3d65aba882cba411c848ee17cc1",
+      "output": "selection.json"
+    },
+    "Hardcore-80-C1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "4e3fb1980de8d7e2147b1b2d7210a4be46f2039ba4d07fafa154ca3d3dcabd97",
+      "output": "selection.json"
+    },
+    "Hardcore-80-C2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "4e3fb1980de8d7e2147b1b2d7210a4be46f2039ba4d07fafa154ca3d3dcabd97",
+      "output": "selection.json"
+    },
+    "Hardcore-80-C3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "4e3fb1980de8d7e2147b1b2d7210a4be46f2039ba4d07fafa154ca3d3dcabd97",
+      "output": "selection.json"
+    },
+    "Hardcore-80-D1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "a9b89b2343bfb69316fe27ecc95ff22f6137e96e5808c98548f1c54ccd2daebd",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-D2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "a9b89b2343bfb69316fe27ecc95ff22f6137e96e5808c98548f1c54ccd2daebd",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-D3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "a9b89b2343bfb69316fe27ecc95ff22f6137e96e5808c98548f1c54ccd2daebd",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-E1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "1ef54b95f5c8e06a96fea7126a1b124dd9033cdfa696a76a453c911a48349fae",
+      "output": "selection.json"
+    },
+    "Hardcore-80-E2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "1ef54b95f5c8e06a96fea7126a1b124dd9033cdfa696a76a453c911a48349fae",
+      "output": "selection.json"
+    },
+    "Hardcore-80-E3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "1ef54b95f5c8e06a96fea7126a1b124dd9033cdfa696a76a453c911a48349fae",
+      "output": "selection.json"
+    },
+    "Hardcore-80-F1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "dacc0ba9ec5a422046b3571d958e47535d19372c2ae268f675af8fb1e84b796a",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-F2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "dacc0ba9ec5a422046b3571d958e47535d19372c2ae268f675af8fb1e84b796a",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-F3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "dacc0ba9ec5a422046b3571d958e47535d19372c2ae268f675af8fb1e84b796a",
+      "output": "actor.txt"
+    },
+    "Hardcore-80-G1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "d9361ac2ca960516e74fc6a84e1586d8d4b959651033be37c3022aca37492549",
+      "output": "selection.json"
+    },
+    "Hardcore-80-G2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "d9361ac2ca960516e74fc6a84e1586d8d4b959651033be37c3022aca37492549",
+      "output": "selection.json"
+    },
+    "Hardcore-80-G3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "d9361ac2ca960516e74fc6a84e1586d8d4b959651033be37c3022aca37492549",
+      "output": "selection.json"
+    },
+    "Hardcore-80-H1": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "fe2dc98bd8ffd2c7e776f62ff3abaf488f697bc7d8bc80285edd78c3904b8ca6",
+      "output": "selection.json"
+    },
+    "Hardcore-80-H2": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "fe2dc98bd8ffd2c7e776f62ff3abaf488f697bc7d8bc80285edd78c3904b8ca6",
+      "output": "selection.json"
+    },
+    "Hardcore-80-H3": {
+      "name": "Hardcore",
+      "band": "80",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        103889,
+        106518
+      ],
+      "prompt_sha256": "fe2dc98bd8ffd2c7e776f62ff3abaf488f697bc7d8bc80285edd78c3904b8ca6",
+      "output": "selection.json"
+    },
+    "Hardcore-max-C1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "C",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "51621a6c8e651af7c7f43476a2e9aec8e132ea841b70dd4c2340bc11e94340c6",
+      "output": "selection.json"
+    },
+    "Hardcore-max-C2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "C",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "51621a6c8e651af7c7f43476a2e9aec8e132ea841b70dd4c2340bc11e94340c6",
+      "output": "selection.json"
+    },
+    "Hardcore-max-C3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "C",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "51621a6c8e651af7c7f43476a2e9aec8e132ea841b70dd4c2340bc11e94340c6",
+      "output": "selection.json"
+    },
+    "Hardcore-max-D1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "D",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "468490c40643e77ee63d927e70d757ada66db7d010b1070cfd136cb60f7aae5a",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-D2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "D",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "468490c40643e77ee63d927e70d757ada66db7d010b1070cfd136cb60f7aae5a",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-D3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "D",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "468490c40643e77ee63d927e70d757ada66db7d010b1070cfd136cb60f7aae5a",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-E1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "E",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "afa6a840ed2ebc927a892ff7da46197882f5e8e3c5d8673cc25e359c1f07453e",
+      "output": "selection.json"
+    },
+    "Hardcore-max-E2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "E",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "afa6a840ed2ebc927a892ff7da46197882f5e8e3c5d8673cc25e359c1f07453e",
+      "output": "selection.json"
+    },
+    "Hardcore-max-E3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "E",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "afa6a840ed2ebc927a892ff7da46197882f5e8e3c5d8673cc25e359c1f07453e",
+      "output": "selection.json"
+    },
+    "Hardcore-max-F1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "F",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "858c6ce2a2653247b448ea8c0219bb26d60b480cd74362bd0612248619e19da5",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-F2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "F",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "858c6ce2a2653247b448ea8c0219bb26d60b480cd74362bd0612248619e19da5",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-F3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "F",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "858c6ce2a2653247b448ea8c0219bb26d60b480cd74362bd0612248619e19da5",
+      "output": "actor.txt"
+    },
+    "Hardcore-max-G1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "G",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "b84189b1b6dfea66b4659de07bb3a9d7b923f3e3d76e9e1e0be0c5823d988378",
+      "output": "selection.json"
+    },
+    "Hardcore-max-G2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "G",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "b84189b1b6dfea66b4659de07bb3a9d7b923f3e3d76e9e1e0be0c5823d988378",
+      "output": "selection.json"
+    },
+    "Hardcore-max-G3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "G",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "b84189b1b6dfea66b4659de07bb3a9d7b923f3e3d76e9e1e0be0c5823d988378",
+      "output": "selection.json"
+    },
+    "Hardcore-max-H1": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "H",
+      "replicate": 1,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "a68a06a4a48b7f4aee64e69d5ac7b02210e397e73441b579705939a8b4c0bb47",
+      "output": "selection.json"
+    },
+    "Hardcore-max-H2": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "H",
+      "replicate": 2,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "a68a06a4a48b7f4aee64e69d5ac7b02210e397e73441b579705939a8b4c0bb47",
+      "output": "selection.json"
+    },
+    "Hardcore-max-H3": {
+      "name": "Hardcore",
+      "band": "max",
+      "condition": "H",
+      "replicate": 3,
+      "bounds": [
+        1,
+        131503
+      ],
+      "prompt_sha256": "a68a06a4a48b7f4aee64e69d5ac7b02210e397e73441b579705939a8b4c0bb47",
+      "output": "selection.json"
+    }
+  }
+}
